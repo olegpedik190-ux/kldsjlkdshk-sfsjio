@@ -17857,6 +17857,20 @@
         "meta": {
           "date": 1795593951
         }
+      },
+      {
+        "name": "Warcraft 3 Shadow Demon",
+        "preview": "Warcraft-3-Shadow-Demon.webp",
+        "file": "Warcraft-3-Shadow-Demon.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          }
+        ],
+        "meta": {
+          "date": 1795593951
+        }
       }
     ],
     "shaders": [
