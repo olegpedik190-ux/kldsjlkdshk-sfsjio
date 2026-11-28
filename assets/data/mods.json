@@ -17335,6 +17335,20 @@
         "meta": {
           "date": 1795274794
         }
+      },
+      {
+        "name": "Anti Mage Custom Wei",
+        "preview": "Anti Mage Custom Wei.webp",
+        "file": "Anti Mage Custom Wei.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "lmbaftd"
+          }
+        ],
+        "meta": {
+          "date": 1795501252
+        }
       }
     ],
     "shaders": [
