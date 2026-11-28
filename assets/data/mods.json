@@ -18095,6 +18095,20 @@
         "meta": {
           "date": 1795593951
         }
+      },
+      {
+        "name": "Warcraft 3 Timbersaw",
+        "preview": "Warcraft-3-Timbersaw.webp",
+        "file": "Warcraft-3-Timbersaw.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          }
+        ],
+        "meta": {
+          "date": 1795593951
+        }
       }
     ],
     "shaders": [
