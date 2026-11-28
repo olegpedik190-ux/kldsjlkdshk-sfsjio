@@ -18165,6 +18165,20 @@
         "meta": {
           "date": 1795593951
         }
+      },
+      {
+        "name": "Warcraft 3 Tusk",
+        "preview": "Warcraft-3-Tusk.webp",
+        "file": "Warcraft-3-Tusk.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          }
+        ],
+        "meta": {
+          "date": 1795593951
+        }
       }
     ],
     "shaders": [
