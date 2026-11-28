@@ -36101,6 +36101,23 @@
           "date": 1792275718,
           "commit-sha": "d06194602246139701f48f3b345468ea89ebff92"
         }
+      },
+      {
+        "name": "Tinker True Spellstechies",
+        "preview": "Tinker True Spellstechies.webp",
+        "file": "Tinker True Spellstechies.zip",
+        "tags": {
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "кирпич фиолетовый"
+          }
+        ],
+        "meta": {
+          "date": 1795821008
+        }
       }
     ],
     "neutral-creeps": [
