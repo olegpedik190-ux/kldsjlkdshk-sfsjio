@@ -18439,6 +18439,23 @@
         "meta": {
           "date": 1795595197
         }
+      },
+      {
+        "name": "Huskar Red",
+        "preview": "Huskar Red.webp",
+        "file": "Huskar Red.zip",
+        "tags": {
+          "effects": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "xvii"
+          }
+        ],
+        "meta": {
+          "date": 1795692079
+        }
       }
     ],
     "shaders": [
