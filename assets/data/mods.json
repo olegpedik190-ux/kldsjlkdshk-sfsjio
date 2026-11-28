@@ -17885,6 +17885,20 @@
         "meta": {
           "date": 1795593951
         }
+      },
+      {
+        "name": "Warcraft 3 Shadow Shaman",
+        "preview": "Warcraft-3-Shadow-Shaman.webp",
+        "file": "Warcraft-3-Shadow-Shaman.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          }
+        ],
+        "meta": {
+          "date": 1795593951
+        }
       }
     ],
     "shaders": [
