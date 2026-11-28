@@ -18375,6 +18375,20 @@
         "meta": {
           "date": 1795593951
         }
+      },
+      {
+        "name": "Warcraft 3 Zeus",
+        "preview": "Warcraft-3-Zeus.webp",
+        "file": "Warcraft-3-Zeus.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          }
+        ],
+        "meta": {
+          "date": 1795593951
+        }
       }
     ],
     "shaders": [
