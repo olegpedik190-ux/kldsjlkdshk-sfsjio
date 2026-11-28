@@ -17675,6 +17675,20 @@
         "meta": {
           "date": 1795593951
         }
+      },
+      {
+        "name": "Warcraft 3 Phantom Assassin",
+        "preview": "Warcraft-3-Phantom-Assassin.webp",
+        "file": "Warcraft-3-Phantom-Assassin.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          }
+        ],
+        "meta": {
+          "date": 1795593951
+        }
       }
     ],
     "shaders": [
