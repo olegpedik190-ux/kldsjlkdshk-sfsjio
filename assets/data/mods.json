@@ -18470,6 +18470,24 @@
         "meta": {
           "date": 1795821008
         }
+      },
+      {
+        "name": "Invoker Rehab",
+        "preview": "Invoker Rehab.webp",
+        "file": "Invoker Rehab.zip",
+        "links": [
+          {
+            "type": "modded",
+            "url": "PerDynn"
+          },
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1795821008
+        }
       }
     ],
     "shaders": [
