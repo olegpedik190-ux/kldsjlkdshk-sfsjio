@@ -18347,6 +18347,20 @@
         "meta": {
           "date": 1795593951
         }
+      },
+      {
+        "name": "Warcraft 3 Witch Doctor",
+        "preview": "Warcraft-3-Witch-Doctor.webp",
+        "file": "Warcraft-3-Witch-Doctor.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          }
+        ],
+        "meta": {
+          "date": 1795593951
+        }
       }
     ],
     "shaders": [
