@@ -17437,6 +17437,20 @@
         "meta": {
           "date": 1795593424
         }
+      },
+      {
+        "name": "Warcraft 3 Mars",
+        "preview": "WC3---Mars.webp",
+        "file": "WC3---Mars.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          }
+        ],
+        "meta": {
+          "date": 1795593424
+        }
       }
     ],
     "shaders": [
