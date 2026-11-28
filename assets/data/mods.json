@@ -17913,6 +17913,20 @@
         "meta": {
           "date": 1795593951
         }
+      },
+      {
+        "name": "Warcraft 3 Skywrath Mage",
+        "preview": "Warcraft-3-Skywrath-Mage.webp",
+        "file": "Warcraft-3-Skywrath-Mage.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          }
+        ],
+        "meta": {
+          "date": 1795593951
+        }
       }
     ],
     "shaders": [
