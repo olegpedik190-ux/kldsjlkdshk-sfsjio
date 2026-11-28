@@ -33640,6 +33640,24 @@
           "date": 1795046713,
           "commit-sha": "9252391ca24d9974bab94fe5b10ad82204d53ddd"
         }
+      },
+      {
+        "name": "Vasilisa Dark Carnival",
+        "preview": "Vasilisa Dark Carnival.webp",
+        "file": "Vasilisa Dark Carnival.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Blessed"
+          },
+          {
+            "type": "preview",
+            "url": "https://youtu.be/-X7csYPhBMs"
+          }
+        ],
+        "meta": {
+          "date": 1795332201
+        }
       }
     ],
     "packs": [
