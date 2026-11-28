@@ -17423,6 +17423,20 @@
         "meta": {
           "date": 1795593424
         }
+      },
+      {
+        "name": "Warcraft 3 Marci",
+        "preview": "WC3---Marci.webp",
+        "file": "WC3---Marci.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          }
+        ],
+        "meta": {
+          "date": 1795593424
+        }
       }
     ],
     "shaders": [
