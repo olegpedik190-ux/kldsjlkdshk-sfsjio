@@ -18235,6 +18235,20 @@
         "meta": {
           "date": 1795593951
         }
+      },
+      {
+        "name": "Warcraft 3 Venomancer",
+        "preview": "Warcraft-3-Venomancer.webp",
+        "file": "Warcraft-3-Venomancer.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          }
+        ],
+        "meta": {
+          "date": 1795593951
+        }
       }
     ],
     "shaders": [
