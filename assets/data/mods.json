@@ -26046,6 +26046,24 @@
           "date": 1794043573,
           "commit-sha": "69bf48a92151f7ff4d1c2fd3f30bd72410dd9451"
         }
+      },
+      {
+        "name": "Pink Hud",
+        "preview": "Pink Hud.webp",
+        "file": "Pink Hud.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "красивое уебище"
+          },
+          {
+            "type": "source",
+            "url": "https://vpkgod.github.io/dota-hud-studio/"
+          }
+        ],
+        "meta": {
+          "date": 1795501252
+        }
       }
     ],
     "high-five": [
