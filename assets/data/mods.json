@@ -17983,6 +17983,20 @@
         "meta": {
           "date": 1795593951
         }
+      },
+      {
+        "name": "Warcraft 3 Spectre",
+        "preview": "Warcraft-3-Spectre.webp",
+        "file": "Warcraft-3-Spectre.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          }
+        ],
+        "meta": {
+          "date": 1795593951
+        }
       }
     ],
     "shaders": [
