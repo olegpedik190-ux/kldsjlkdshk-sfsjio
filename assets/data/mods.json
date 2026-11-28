@@ -18407,6 +18407,20 @@
         "meta": {
           "date": 1795595197
         }
+      },
+      {
+        "name": "Pudge Midas Slapper",
+        "preview": "Pudge Midas Slapper.webp",
+        "file": "Pudge Midas Slapper.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          }
+        ],
+        "meta": {
+          "date": 1795595197
+        }
       }
     ],
     "shaders": [
