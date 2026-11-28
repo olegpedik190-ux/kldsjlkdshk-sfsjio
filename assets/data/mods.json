@@ -18389,6 +18389,24 @@
         "meta": {
           "date": 1795593951
         }
+      },
+      {
+        "name": "Natures Prophet Furion",
+        "preview": "Natures Prophet Furion.webp",
+        "file": "Natures Prophet Furion.zip",
+        "links": [
+          {
+            "type": "modded",
+            "url": "Anonymous"
+          },
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1795595197
+        }
       }
     ],
     "shaders": [
