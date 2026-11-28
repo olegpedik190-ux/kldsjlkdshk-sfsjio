@@ -17633,6 +17633,20 @@
         "meta": {
           "date": 1795593951
         }
+      },
+      {
+        "name": "Warcraft 3 Oracle",
+        "preview": "Warcraft-3-Oracle.webp",
+        "file": "Warcraft-3-Oracle.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          }
+        ],
+        "meta": {
+          "date": 1795593951
+        }
       }
     ],
     "shaders": [
