@@ -26064,6 +26064,24 @@
         "meta": {
           "date": 1795501252
         }
+      },
+      {
+        "name": "Origami Tobiichi Hud",
+        "preview": "Origami Tobiichi Hud.webp",
+        "file": "Origami Tobiichi Hud.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "MAKCIKOVICH"
+          },
+          {
+            "type": "source",
+            "url": "https://vpkgod.github.io/dota-hud-studio/"
+          }
+        ],
+        "meta": {
+          "date": 1795501252
+        }
       }
     ],
     "high-five": [
