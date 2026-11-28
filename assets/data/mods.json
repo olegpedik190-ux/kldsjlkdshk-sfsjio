@@ -18421,6 +18421,24 @@
         "meta": {
           "date": 1795595197
         }
+      },
+      {
+        "name": "Riki Ghostface",
+        "preview": "Riki Ghostface.webp",
+        "file": "Riki Ghostface.zip",
+        "tags": {
+          "effects": true,
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "Mirik522"
+          }
+        ],
+        "meta": {
+          "date": 1795595197
+        }
       }
     ],
     "shaders": [
