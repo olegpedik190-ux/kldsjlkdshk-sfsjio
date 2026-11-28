@@ -17381,6 +17381,20 @@
         "meta": {
           "date": 1795501252
         }
+      },
+      {
+        "name": "Warcraft 3 Luna",
+        "preview": "WC3---Luna.webp",
+        "file": "WC3---Luna.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          }
+        ],
+        "meta": {
+          "date": 1795593424
+        }
       }
     ],
     "shaders": [
