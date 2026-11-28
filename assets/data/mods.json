@@ -18137,6 +18137,20 @@
         "meta": {
           "date": 1795593951
         }
+      },
+      {
+        "name": "Warcraft 3 Treant Protector",
+        "preview": "Warcraft-3-Treant-Protector.webp",
+        "file": "Warcraft-3-Treant-Protector.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          }
+        ],
+        "meta": {
+          "date": 1795593951
+        }
       }
     ],
     "shaders": [
