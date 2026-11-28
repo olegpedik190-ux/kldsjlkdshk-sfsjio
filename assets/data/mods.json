@@ -17871,6 +17871,20 @@
         "meta": {
           "date": 1795593951
         }
+      },
+      {
+        "name": "Warcraft 3 Shadow Fiend",
+        "preview": "Warcraft-3-Shadow-Fiend.webp",
+        "file": "Warcraft-3-Shadow-Fiend.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          }
+        ],
+        "meta": {
+          "date": 1795593951
+        }
       }
     ],
     "shaders": [
