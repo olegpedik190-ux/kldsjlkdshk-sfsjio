@@ -17689,6 +17689,20 @@
         "meta": {
           "date": 1795593951
         }
+      },
+      {
+        "name": "Warcraft 3 Phantom Lancer",
+        "preview": "Warcraft-3-Phantom-Lancer.webp",
+        "file": "Warcraft-3-Phantom-Lancer.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          }
+        ],
+        "meta": {
+          "date": 1795593951
+        }
       }
     ],
     "shaders": [
