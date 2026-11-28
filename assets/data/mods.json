@@ -18151,6 +18151,20 @@
         "meta": {
           "date": 1795593951
         }
+      },
+      {
+        "name": "Warcraft 3 Troll Warlord",
+        "preview": "Warcraft-3-Troll-Warlord.webp",
+        "file": "Warcraft-3-Troll-Warlord.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          }
+        ],
+        "meta": {
+          "date": 1795593951
+        }
       }
     ],
     "shaders": [
