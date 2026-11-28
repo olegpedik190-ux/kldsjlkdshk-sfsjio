@@ -17363,6 +17363,24 @@
         "meta": {
           "date": 1795501252
         }
+      },
+      {
+        "name": "Shadow Fiend Neiroslop",
+        "preview": "Shadow Fiend Neiroslop.webp",
+        "file": "Shadow Fiend Neiroslop.zip",
+        "links": [
+          {
+            "type": "modded",
+            "url": "ifrully"
+          },
+          {
+            "type": "author",
+            "url": "Amir4an"
+          }
+        ],
+        "meta": {
+          "date": 1795501252
+        }
       }
     ],
     "shaders": [
