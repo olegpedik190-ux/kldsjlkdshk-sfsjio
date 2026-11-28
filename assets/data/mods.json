@@ -17493,6 +17493,20 @@
         "meta": {
           "date": 1795593424
         }
+      },
+      {
+        "name": "Warcraft 3 Monkey King",
+        "preview": "WC3---Monkey-King.webp",
+        "file": "WC3---Monkey-King.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          }
+        ],
+        "meta": {
+          "date": 1795593424
+        }
       }
     ],
     "shaders": [
