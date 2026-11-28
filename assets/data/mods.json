@@ -17717,6 +17717,20 @@
         "meta": {
           "date": 1795593951
         }
+      },
+      {
+        "name": "Warcraft 3 Primal Beast",
+        "preview": "Warcraft-3-Primal-Beast.webp",
+        "file": "Warcraft-3-Primal-Beast.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          }
+        ],
+        "meta": {
+          "date": 1795593951
+        }
       }
     ],
     "shaders": [
