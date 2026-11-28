@@ -17303,6 +17303,24 @@
         "meta": {
           "date": 1795168005
         }
+      },
+      {
+        "name": "Sven Berserk",
+        "preview": "Sven Berserk.webp",
+        "file": "Sven Berserk.zip",
+        "tags": {
+          "effects": true,
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "laskotdota"
+          }
+        ],
+        "meta": {
+          "date": 1795226491
+        }
       }
     ],
     "shaders": [
