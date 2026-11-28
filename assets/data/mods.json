@@ -17521,6 +17521,20 @@
         "meta": {
           "date": 1795593424
         }
+      },
+      {
+        "name": "Warcraft 3 Muerta",
+        "preview": "Warcraft-3-Muerta.webp",
+        "file": "Warcraft-3-Muerta.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          }
+        ],
+        "meta": {
+          "date": 1795593951
+        }
       }
     ],
     "shaders": [
