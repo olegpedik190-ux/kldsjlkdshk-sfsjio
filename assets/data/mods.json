@@ -18221,6 +18221,20 @@
         "meta": {
           "date": 1795593951
         }
+      },
+      {
+        "name": "Warcraft 3 Vengeful Spirit",
+        "preview": "Warcraft-3-Vengeful-Spirit.webp",
+        "file": "Warcraft-3-Vengeful-Spirit.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          }
+        ],
+        "meta": {
+          "date": 1795593951
+        }
       }
     ],
     "shaders": [
