@@ -17465,6 +17465,20 @@
         "meta": {
           "date": 1795593424
         }
+      },
+      {
+        "name": "Warcraft 3 Meepo",
+        "preview": "WC3---Meepo.webp",
+        "file": "WC3---Meepo.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          }
+        ],
+        "meta": {
+          "date": 1795593424
+        }
       }
     ],
     "shaders": [
