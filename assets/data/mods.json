@@ -20447,6 +20447,23 @@
                 "date": 1793329448,
                 "commit-sha": "97d506e71e3b8caffa716dcd2018b0dd99e64c66"
               }
+            },
+            {
+              "name": "Keeper Of The Light Dagon",
+              "preview": "Keeper Of The Light Dagon.webp",
+              "file": "Keeper Of The Light Dagon.zip",
+              "tags": {
+                "weapon": true
+              },
+              "links": [
+                {
+                  "type": "author",
+                  "url": "Maxiiimka927"
+                }
+              ],
+              "meta": {
+                "date": 1795692079
+              }
             }
           ]
         },
