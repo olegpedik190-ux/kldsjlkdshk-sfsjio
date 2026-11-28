@@ -18081,6 +18081,20 @@
         "meta": {
           "date": 1795593951
         }
+      },
+      {
+        "name": "Warcraft 3 Tidehunter",
+        "preview": "Warcraft-3-Tidehunter.webp",
+        "file": "Warcraft-3-Tidehunter.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          }
+        ],
+        "meta": {
+          "date": 1795593951
+        }
       }
     ],
     "shaders": [
