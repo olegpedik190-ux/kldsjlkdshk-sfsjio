@@ -17409,6 +17409,20 @@
         "meta": {
           "date": 1795593424
         }
+      },
+      {
+        "name": "Warcraft 3 Magnus",
+        "preview": "WC3---Magnus.webp",
+        "file": "WC3---Magnus.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          }
+        ],
+        "meta": {
+          "date": 1795593424
+        }
       }
     ],
     "shaders": [
