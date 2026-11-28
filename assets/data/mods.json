@@ -17647,6 +17647,20 @@
         "meta": {
           "date": 1795593951
         }
+      },
+      {
+        "name": "Warcraft 3 Outworld Destroyer",
+        "preview": "Warcraft-3-Outworld-Destroyer.webp",
+        "file": "Warcraft-3-Outworld-Destroyer.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          }
+        ],
+        "meta": {
+          "date": 1795593951
+        }
       }
     ],
     "shaders": [
