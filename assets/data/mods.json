@@ -24327,6 +24327,20 @@
           "date": 1764638549,
           "commit-sha": "894db937fdce8ff1f13b4221a7f3b6920b59abc4"
         }
+      },
+      {
+        "name": "Viperr Announcer",
+        "preview": "Viperr Announcer.webp",
+        "file": "Viperr Announcer.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "samoredoto"
+          }
+        ],
+        "meta": {
+          "date": 1795274794
+        }
       }
     ],
     "pedestal": [
