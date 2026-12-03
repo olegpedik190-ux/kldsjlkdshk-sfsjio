@@ -26644,6 +26644,24 @@
         "meta": {
           "date": 1795944761
         }
+      },
+      {
+        "name": "Light-Grey Hud",
+        "preview": "Light-Grey Hud.webp",
+        "file": "Light-Grey Hud.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "anyquu"
+          },
+          {
+            "type": "source",
+            "url": "https://vpkgod.github.io/dota-hud-studio/"
+          }
+        ],
+        "meta": {
+          "date": 1795944761
+        }
       }
     ],
     "high-five": [
