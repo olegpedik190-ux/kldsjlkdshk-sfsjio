@@ -18923,6 +18923,20 @@
         "meta": {
           "date": 1796304928
         }
+      },
+      {
+        "name": "Clinkz Sizzling Saterist",
+        "preview": "Clinkz Sizzling Saterist.webp",
+        "file": "Clinkz Sizzling Saterist.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "J0nathan550"
+          }
+        ],
+        "meta": {
+          "date": 1796304928
+        }
       }
     ],
     "shaders": [
