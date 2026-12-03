@@ -18937,6 +18937,20 @@
         "meta": {
           "date": 1796304928
         }
+      },
+      {
+        "name": "Anti Mage Benandanti Blade",
+        "preview": "Anti Mage Benandanti Blade.webp",
+        "file": "Anti Mage Benandanti Blade.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "J0nathan550"
+          }
+        ],
+        "meta": {
+          "date": 1796304928
+        }
       }
     ],
     "shaders": [
