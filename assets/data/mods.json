@@ -18568,6 +18568,20 @@
         "meta": {
           "date": 1795944761
         }
+      },
+      {
+        "name": "Brewmaster Loaded Prospects",
+        "preview": "Brewmaster Loaded Prospects.webp",
+        "file": "Brewmaster Loaded Prospects.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "simonchmel"
+          }
+        ],
+        "meta": {
+          "date": 1795944761
+        }
       }
     ],
     "shaders": [
