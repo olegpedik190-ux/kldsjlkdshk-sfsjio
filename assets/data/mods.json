@@ -36882,6 +36882,20 @@
         "meta": {
           "date": 1795821008
         }
+      },
+      {
+        "name": "Arc Warden Portrait",
+        "preview": "Arc Warden Portrait.webp",
+        "file": "Arc Warden Portrait.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "зеркальная броня"
+          }
+        ],
+        "meta": {
+          "date": 1795944761
+        }
       }
     ],
     "neutral-creeps": [
