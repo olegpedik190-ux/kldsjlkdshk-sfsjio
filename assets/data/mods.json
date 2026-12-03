@@ -36896,6 +36896,23 @@
         "meta": {
           "date": 1795944761
         }
+      },
+      {
+        "name": "Anti Mage Serga Chapalov",
+        "preview": "Anti Mage Serga Chapalov.webp",
+        "file": "Anti Mage Serga Chapalov.zip",
+        "tags": {
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "Kaspolter"
+          }
+        ],
+        "meta": {
+          "date": 1796168815
+        }
       }
     ],
     "neutral-creeps": [
