@@ -18859,6 +18859,24 @@
         "meta": {
           "date": 1796300795
         }
+      },
+      {
+        "name": "Sven Persona",
+        "preview": "Sven Persona.webp",
+        "file": "Sven Persona.zip",
+        "tags": {
+          "effects": true,
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "J0nathan550"
+          }
+        ],
+        "meta": {
+          "date": 1796300795
+        }
       }
     ],
     "shaders": [
