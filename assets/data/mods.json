@@ -18909,6 +18909,20 @@
         "meta": {
           "date": 1796304928
         }
+      },
+      {
+        "name": "Ringmaster Puppet King",
+        "preview": "Ringmaster Puppet King.webp",
+        "file": "Ringmaster Puppet King.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "J0nathan550"
+          }
+        ],
+        "meta": {
+          "date": 1796304928
+        }
       }
     ],
     "shaders": [
