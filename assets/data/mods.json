@@ -18805,6 +18805,24 @@
         "meta": {
           "date": 1796125753
         }
+      },
+      {
+        "name": "Lifestealer Persona",
+        "preview": "Lifestealer Persona.webp",
+        "file": "Lifestealer Persona.zip",
+        "tags": {
+          "effects": true,
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "J0nathan550"
+          }
+        ],
+        "meta": {
+          "date": 1796300795
+        }
       }
     ],
     "shaders": [
