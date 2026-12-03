@@ -26626,6 +26626,24 @@
         "meta": {
           "date": 1795693403
         }
+      },
+      {
+        "name": "Sora V2 Hud",
+        "preview": "Sora V2 Hud.webp",
+        "file": "Sora V2 Hud.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "smirnoff"
+          },
+          {
+            "type": "source",
+            "url": "https://vpkgod.github.io/dota-hud-studio/"
+          }
+        ],
+        "meta": {
+          "date": 1795944761
+        }
       }
     ],
     "high-five": [
