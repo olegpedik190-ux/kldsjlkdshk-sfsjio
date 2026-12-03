@@ -18759,6 +18759,24 @@
         "meta": {
           "date": 1796050467
         }
+      },
+      {
+        "name": "Viper Hollow Purple",
+        "preview": "Viper Hollow Purple.webp",
+        "file": "Viper Hollow Purple.zip",
+        "tags": {
+          "effects": true,
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "archikun"
+          }
+        ],
+        "meta": {
+          "date": 1796169643
+        }
       }
     ],
     "shaders": [
