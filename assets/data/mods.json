@@ -29460,6 +29460,23 @@
         "meta": {
           "date": 1795501252
         }
+      },
+      {
+        "name": "Frieren Background",
+        "preview": "Frieren Background.webp",
+        "file": "Frieren Background.zip",
+        "tags": {
+          "video": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "Astolfo I Fate"
+          }
+        ],
+        "meta": {
+          "date": 1795944761
+        }
       }
     ],
     "tools": [
