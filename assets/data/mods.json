@@ -18537,6 +18537,23 @@
         "meta": {
           "date": 1795944761
         }
+      },
+      {
+        "name": "Tinker Og Icons",
+        "preview": "Tinker Og Icons.webp",
+        "file": "Tinker Og Icons.zip",
+        "tags": {
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "кирпич фиолетовый"
+          }
+        ],
+        "meta": {
+          "date": 1795944761
+        }
       }
     ],
     "shaders": [
