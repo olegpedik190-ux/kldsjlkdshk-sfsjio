@@ -18710,6 +18710,20 @@
         "meta": {
           "date": 1796045590
         }
+      },
+      {
+        "name": "Chaos Knight Viva La Zvezd",
+        "preview": "Chaos Knight Viva La Zvezd.webp",
+        "file": "Chaos Knight Viva La Zvezd.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "драг"
+          }
+        ],
+        "meta": {
+          "date": 1796045590
+        }
       }
     ],
     "shaders": [
