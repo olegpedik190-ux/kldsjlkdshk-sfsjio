@@ -20299,6 +20299,20 @@
           "date": 1793866697,
           "commit-sha": "f1b462a5b2fca0169d7339829941287b65071296"
         }
+      },
+      {
+        "name": "Carnival",
+        "preview": "Carnival.webp",
+        "file": "Carnival.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "hrdq"
+          }
+        ],
+        "meta": {
+          "date": 1796269095
+        }
       }
     ],
     "trees": [
