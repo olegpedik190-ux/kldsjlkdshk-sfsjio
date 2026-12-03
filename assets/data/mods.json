@@ -18891,6 +18891,24 @@
         "meta": {
           "date": 1796304928
         }
+      },
+      {
+        "name": "Pugna Persona",
+        "preview": "Pugna Persona.webp",
+        "file": "Pugna Persona.zip",
+        "tags": {
+          "effects": true,
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "J0nathan550"
+          }
+        ],
+        "meta": {
+          "date": 1796304928
+        }
       }
     ],
     "shaders": [
