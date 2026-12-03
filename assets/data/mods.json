@@ -34390,6 +34390,28 @@
         "meta": {
           "date": 1795944761
         }
+      },
+      {
+        "name": "Bee Swarm Simulator Sounds",
+        "preview": "Bee Swarm Simulator Sounds.webp",
+        "file": "Bee Swarm Simulator Sounds.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "beedota"
+          },
+          {
+            "type": "author",
+            "url": "bb_b_bb, bandanaw"
+          },
+          {
+            "type": "preview",
+            "url": "https://youtu.be/un4gucQ6-Qc"
+          }
+        ],
+        "meta": {
+          "date": 1796300795
+        }
       }
     ],
     "packs": [
