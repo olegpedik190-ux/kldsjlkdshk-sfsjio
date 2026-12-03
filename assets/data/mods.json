@@ -18671,6 +18671,24 @@
         "meta": {
           "date": 1796045590
         }
+      },
+      {
+        "name": "Black And White Hoodwink",
+        "preview": "Black And White Hoodwink.webp",
+        "file": "Black And White Hoodwink.zip",
+        "tags": {
+          "effects": true,
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "Alowyy1"
+          }
+        ],
+        "meta": {
+          "date": 1796045590
+        }
       }
     ],
     "shaders": [
