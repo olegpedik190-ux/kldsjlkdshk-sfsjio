@@ -18582,6 +18582,24 @@
         "meta": {
           "date": 1795944761
         }
+      },
+      {
+        "name": "Earth Spirit Zemelya",
+        "preview": "Earth Spirit Zemelya.webp",
+        "file": "Earth Spirit Zemelya.zip",
+        "links": [
+          {
+            "type": "modded",
+            "url": "PerDynn"
+          },
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1795944761
+        }
       }
     ],
     "shaders": [
