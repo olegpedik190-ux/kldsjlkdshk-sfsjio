@@ -18502,6 +18502,24 @@
         "meta": {
           "date": 1795821008
         }
+      },
+      {
+        "name": "Batrider Night Terror Crow",
+        "preview": "Batrider Night Terror Crow.webp",
+        "file": "Batrider Night Terror Crow.zip",
+        "tags": {
+          "effects": true,
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "andrej33"
+          }
+        ],
+        "meta": {
+          "date": 1795944761
+        }
       }
     ],
     "shaders": [
