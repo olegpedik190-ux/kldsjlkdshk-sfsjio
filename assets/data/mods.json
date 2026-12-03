@@ -18520,6 +18520,23 @@
         "meta": {
           "date": 1795944761
         }
+      },
+      {
+        "name": "Techies Og Icons",
+        "preview": "Techies Og Icons.webp",
+        "file": "Techies Og Icons.zip",
+        "tags": {
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "кирпич фиолетовый"
+          }
+        ],
+        "meta": {
+          "date": 1795944761
+        }
       }
     ],
     "shaders": [
