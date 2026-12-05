@@ -23998,6 +23998,24 @@
           "date": 1794347188,
           "commit-sha": "e7fb5a6367295602ea901c681230b66a875d4da5"
         }
+      },
+      {
+        "name": "Aghanims Roshan Hat",
+        "preview": "Aghanims Roshan Hat.webp",
+        "file": "Aghanims Roshan Hat.zip",
+        "tags": {
+          "effects": true,
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "hrdq"
+          }
+        ],
+        "meta": {
+          "date": 1796314393
+        }
       }
     ],
     "ancient": [
