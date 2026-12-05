@@ -24034,6 +24034,24 @@
         "meta": {
           "date": 1796314393
         }
+      },
+      {
+        "name": "Eternal Roshan Hat",
+        "preview": "Eternal Roshan Hat.webp",
+        "file": "Eternal Roshan Hat.zip",
+        "tags": {
+          "effects": true,
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "hrdq"
+          }
+        ],
+        "meta": {
+          "date": 1796314393
+        }
       }
     ],
     "ancient": [
