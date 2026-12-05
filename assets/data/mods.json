@@ -19033,6 +19033,29 @@
         "meta": {
           "date": 1796046633
         }
+      },
+      {
+        "name": "Nude Templar Assassin",
+        "preview": "Nude Templar Assassin.webp",
+        "file": "Nude Templar Assassin.zip",
+        "tags": {
+          "effects": false,
+          "icons": false,
+          "adult": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          },
+          {
+            "type": "source",
+            "url": "https://sfmlab.com/"
+          }
+        ],
+        "meta": {
+          "date": 1796046690
+        }
       }
     ],
     "shaders": [
