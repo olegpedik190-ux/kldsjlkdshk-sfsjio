@@ -24016,6 +24016,24 @@
         "meta": {
           "date": 1796314393
         }
+      },
+      {
+        "name": "Cosmic Roshan Hat",
+        "preview": "Cosmic Roshan Hat.webp",
+        "file": "Cosmic Roshan Hat.zip",
+        "tags": {
+          "effects": true,
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "hrdq"
+          }
+        ],
+        "meta": {
+          "date": 1796314393
+        }
       }
     ],
     "ancient": [
