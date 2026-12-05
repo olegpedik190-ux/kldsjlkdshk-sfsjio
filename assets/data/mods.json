@@ -24901,6 +24901,24 @@
           "date": 1795162294,
           "commit-sha": "e385522091c89de83aff557764e5f5868900ba3c"
         }
+      },
+      {
+        "name": "Mega Kill By Tapich",
+        "preview": "Mega Kill By Tapich.webp",
+        "file": "Mega Kill By Tapich.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "tapich"
+          },
+          {
+            "type": "source",
+            "url": "https://youtu.be/444FXiYPGvk"
+          }
+        ],
+        "meta": {
+          "date": 1796429301
+        }
       }
     ],
     "announcers": [
