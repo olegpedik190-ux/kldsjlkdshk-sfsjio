@@ -21674,6 +21674,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Hoodwink Swiftpaw Larcenist",
+        "preview": "Hoodwink Swiftpaw Larcenist.webp",
+        "file": "Hoodwink Swiftpaw Larcenist.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
