@@ -19294,6 +19294,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Anti Mage Harvests Acolyte",
+        "preview": "Anti Mage Harvests Acolyte.webp",
+        "file": "Anti Mage Harvests Acolyte.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
