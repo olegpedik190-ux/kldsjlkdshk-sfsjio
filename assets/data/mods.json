@@ -19784,6 +19784,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Bloodseeker Gifts of the Flayed Twins",
+        "preview": "Bloodseeker Gifts of the Flayed Twins.webp",
+        "file": "Bloodseeker Gifts of the Flayed Twins.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
