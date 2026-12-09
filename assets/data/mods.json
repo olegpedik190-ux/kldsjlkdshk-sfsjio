@@ -21702,6 +21702,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Huskar Nothacoatl Armaments",
+        "preview": "Huskar Nothacoatl Armaments.webp",
+        "file": "Huskar Nothacoatl Armaments.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
