@@ -19910,6 +19910,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Bristleback BB Forsaken Defender",
+        "preview": "Bristleback BB Forsaken Defender.webp",
+        "file": "Bristleback BB Forsaken Defender.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
