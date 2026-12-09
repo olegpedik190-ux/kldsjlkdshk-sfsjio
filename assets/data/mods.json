@@ -19266,6 +19266,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Ancient Apparition Sovereign of the Eternal Void",
+        "preview": "Ancient Apparition Sovereign of the Eternal Void.webp",
+        "file": "Ancient Apparition Sovereign of the Eternal Void.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
