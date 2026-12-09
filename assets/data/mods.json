@@ -19798,6 +19798,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Bloodseeker Grim Harvester",
+        "preview": "Bloodseeker Grim Harvester.webp",
+        "file": "Bloodseeker Grim Harvester.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
