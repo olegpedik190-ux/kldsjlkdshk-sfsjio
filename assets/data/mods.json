@@ -19616,6 +19616,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Bane Virulent pest",
+        "preview": "Bane Virulent pest.webp",
+        "file": "Bane Virulent pest.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
