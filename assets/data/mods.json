@@ -21842,6 +21842,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Keeper of the Light Enlighter",
+        "preview": "Keeper of the Light Enlighter.webp",
+        "file": "Keeper of the Light Enlighter.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
