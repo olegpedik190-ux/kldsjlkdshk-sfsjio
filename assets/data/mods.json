@@ -21464,6 +21464,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Grimstroke Dark walker",
+        "preview": "Grimstroke Dark walker.webp",
+        "file": "Grimstroke Dark walker.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
