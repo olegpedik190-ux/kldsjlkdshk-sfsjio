@@ -21296,6 +21296,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Ember Spirit The Demon Claw",
+        "preview": "Ember Spirit The Demon Claw.webp",
+        "file": "Ember Spirit The Demon Claw.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
