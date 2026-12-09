@@ -20582,6 +20582,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Dark Willow Lily Willow",
+        "preview": "Dark Willow Lily Willow.webp",
+        "file": "Dark Willow Lily Willow.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
