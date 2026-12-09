@@ -20036,6 +20036,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Broodmother Silksong Machine",
+        "preview": "Broodmother Silksong Machine.webp",
+        "file": "Broodmother Silksong Machine.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
