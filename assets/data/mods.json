@@ -21898,6 +21898,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Kez Ronin Rooster",
+        "preview": "Kez Ronin Rooster.webp",
+        "file": "Kez Ronin Rooster.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
