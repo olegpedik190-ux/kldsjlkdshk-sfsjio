@@ -19854,6 +19854,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Bounty Hunter Soul Chaser",
+        "preview": "Bounty Hunter Soul Chaser.webp",
+        "file": "Bounty Hunter Soul Chaser.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
