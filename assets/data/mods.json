@@ -20568,6 +20568,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Dark Willow Illusion Euphoria",
+        "preview": "Dark Willow Illusion Euphoria.webp",
+        "file": "Dark Willow Illusion Euphoria.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
