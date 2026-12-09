@@ -20064,6 +20064,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Centaur Warrunner Knight of the Lilies",
+        "preview": "Centaur Warrunner Knight of the Lilies.webp",
+        "file": "Centaur Warrunner Knight of the Lilies.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
