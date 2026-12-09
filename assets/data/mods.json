@@ -19630,6 +19630,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Batrider Bat outta hell",
+        "preview": "Batrider Bat outta hell.webp",
+        "file": "Batrider Bat outta hell.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
