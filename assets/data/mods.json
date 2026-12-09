@@ -19686,6 +19686,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Beastmaster Barnmaster",
+        "preview": "Beastmaster Barnmaster.webp",
+        "file": "Beastmaster Barnmaster.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
