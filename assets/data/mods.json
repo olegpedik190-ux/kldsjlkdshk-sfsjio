@@ -19168,6 +19168,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Ancient Apparition Frosty Apparation",
+        "preview": "Ancient Apparition Frosty Apparation.webp",
+        "file": "Ancient Apparition Frosty Apparation.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
