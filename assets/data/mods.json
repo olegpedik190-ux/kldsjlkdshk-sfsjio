@@ -21128,6 +21128,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Drow Ranger Yule Spirit",
+        "preview": "Drow Ranger Yule Spirit.webp",
+        "file": "Drow Ranger Yule Spirit.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
