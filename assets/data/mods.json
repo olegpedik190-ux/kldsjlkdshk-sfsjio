@@ -21660,6 +21660,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Hoodwink Squirrelvival",
+        "preview": "Hoodwink Squirrelvival.webp",
+        "file": "Hoodwink Squirrelvival.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
