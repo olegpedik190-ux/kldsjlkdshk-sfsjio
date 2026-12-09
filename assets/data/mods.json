@@ -19672,6 +19672,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Batrider Vulture Rider",
+        "preview": "Batrider Vulture Rider.webp",
+        "file": "Batrider Vulture Rider.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
