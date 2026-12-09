@@ -20540,6 +20540,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Dark Willow Fae of the Emberwoods",
+        "preview": "Dark Willow Fae of the Emberwoods.webp",
+        "file": "Dark Willow Fae of the Emberwoods.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
