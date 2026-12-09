@@ -19490,6 +19490,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Bane Acolyte of the Singularity",
+        "preview": "Bane Acolyte of the Singularity.webp",
+        "file": "Bane Acolyte of the Singularity.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
