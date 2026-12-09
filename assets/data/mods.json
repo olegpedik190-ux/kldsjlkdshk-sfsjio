@@ -20708,6 +20708,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Dazzle Smoky Dreamer",
+        "preview": "Dazzle Smoky Dreamer.webp",
+        "file": "Dazzle Smoky Dreamer.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
