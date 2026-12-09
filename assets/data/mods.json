@@ -20372,6 +20372,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Dark Seer Augur Of The Deep",
+        "preview": "Dark Seer Augur Of The Deep.webp",
+        "file": "Dark Seer Augur Of The Deep.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
