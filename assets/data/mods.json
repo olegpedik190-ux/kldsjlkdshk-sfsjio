@@ -21856,6 +21856,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Keeper of the Light Keeper Knight of the Light",
+        "preview": "Keeper of the Light Keeper Knight of the Light.webp",
+        "file": "Keeper of the Light Keeper Knight of the Light.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
