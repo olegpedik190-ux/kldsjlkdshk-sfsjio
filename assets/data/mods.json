@@ -21282,6 +21282,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Ember Spirit Loong warrior",
+        "preview": "Ember Spirit Loong warrior.webp",
+        "file": "Ember Spirit Loong warrior.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
