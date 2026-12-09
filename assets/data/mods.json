@@ -21184,6 +21184,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Earth Spirit Sage of the Jade Cliffs",
+        "preview": "Earth Spirit Sage of the Jade Cliffs.webp",
+        "file": "Earth Spirit Sage of the Jade Cliffs.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
