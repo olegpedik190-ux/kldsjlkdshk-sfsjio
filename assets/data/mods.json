@@ -21730,6 +21730,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Jakiro Elemental Chimera",
+        "preview": "Jakiro Elemental Chimera.webp",
+        "file": "Jakiro Elemental Chimera.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
