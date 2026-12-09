@@ -21044,6 +21044,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Dragon Knight Shadow Warden",
+        "preview": "Dragon Knight Shadow Warden.webp",
+        "file": "Dragon Knight Shadow Warden.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
