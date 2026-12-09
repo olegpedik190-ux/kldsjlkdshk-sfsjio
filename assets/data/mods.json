@@ -20764,6 +20764,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Death Prophet Bloodroot Seer",
+        "preview": "Death Prophet Bloodroot Seer.webp",
+        "file": "Death Prophet Bloodroot Seer.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
