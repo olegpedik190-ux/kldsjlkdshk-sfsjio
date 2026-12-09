@@ -20666,6 +20666,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Dawnbreaker Horse Man",
+        "preview": "Dawnbreaker Horse Man.webp",
+        "file": "Dawnbreaker Horse Man.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
