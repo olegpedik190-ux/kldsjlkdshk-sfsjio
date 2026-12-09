@@ -21058,6 +21058,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Drow Ranger DeathBlossom Drow",
+        "preview": "Drow Ranger DeathBlossom Drow.webp",
+        "file": "Drow Ranger DeathBlossom Drow.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
