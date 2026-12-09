@@ -19546,6 +19546,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Bane Nightmare of Dark Feather",
+        "preview": "Bane Nightmare of Dark Feather.webp",
+        "file": "Bane Nightmare of Dark Feather.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
