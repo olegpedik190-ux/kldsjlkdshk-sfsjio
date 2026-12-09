@@ -19756,6 +19756,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Bloodseeker Bloodthirsty slasher",
+        "preview": "Bloodseeker Bloodthirsty slasher.webp",
+        "file": "Bloodseeker Bloodthirsty slasher.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
