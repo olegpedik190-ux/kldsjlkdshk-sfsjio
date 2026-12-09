@@ -21436,6 +21436,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Faceless Void Eye of Super Dimensional",
+        "preview": "Faceless Void Eye of Super Dimensional.webp",
+        "file": "Faceless Void Eye of Super Dimensional.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
