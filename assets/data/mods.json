@@ -20232,6 +20232,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Clockwerk Knight of the Tower",
+        "preview": "Clockwerk Knight of the Tower.webp",
+        "file": "Clockwerk Knight of the Tower.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
