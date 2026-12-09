@@ -20414,6 +20414,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Dark Seer DarkSeer Astrologer",
+        "preview": "Dark Seer DarkSeer Astrologer.webp",
+        "file": "Dark Seer DarkSeer Astrologer.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
