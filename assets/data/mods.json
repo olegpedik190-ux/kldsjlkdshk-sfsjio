@@ -21072,6 +21072,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Drow Ranger Drow Goddess of Woods",
+        "preview": "Drow Ranger Drow Goddess of Woods.webp",
+        "file": "Drow Ranger Drow Goddess of Woods.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
