@@ -21324,6 +21324,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Enchantress Coquettish Rose",
+        "preview": "Enchantress Coquettish Rose.webp",
+        "file": "Enchantress Coquettish Rose.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
