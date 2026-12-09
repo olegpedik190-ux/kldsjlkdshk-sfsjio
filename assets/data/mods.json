@@ -19056,6 +19056,20 @@
         "meta": {
           "date": 1796046690
         }
+      },
+      {
+        "name": "Abaddon Abbaddon Everblack",
+        "preview": "Abaddon Abbaddon Everblack.webp",
+        "file": "Abaddon Abbaddon Everblack.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
