@@ -20162,6 +20162,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Clockwerk Ancient Mechanism",
+        "preview": "Clockwerk Ancient Mechanism.webp",
+        "file": "Clockwerk Ancient Mechanism.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
