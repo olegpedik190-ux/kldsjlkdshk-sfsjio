@@ -20022,6 +20022,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Broodmother Nightmare",
+        "preview": "Broodmother Nightmare.webp",
+        "file": "Broodmother Nightmare.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
