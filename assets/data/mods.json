@@ -21212,6 +21212,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Earthshaker Ruinous Anchorite",
+        "preview": "Earthshaker Ruinous Anchorite.webp",
+        "file": "Earthshaker Ruinous Anchorite.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
