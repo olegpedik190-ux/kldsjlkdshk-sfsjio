@@ -21492,6 +21492,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Grimstroke Murderous Ink",
+        "preview": "Grimstroke Murderous Ink.webp",
+        "file": "Grimstroke Murderous Ink.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
