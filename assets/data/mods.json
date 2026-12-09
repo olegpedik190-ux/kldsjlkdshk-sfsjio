@@ -20848,6 +20848,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Death Prophet Wraith Feather Elegy",
+        "preview": "Death Prophet Wraith Feather Elegy.webp",
+        "file": "Death Prophet Wraith Feather Elegy.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
