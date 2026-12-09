@@ -19322,6 +19322,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Anti Mage North Witchhunter",
+        "preview": "Anti Mage North Witchhunter.webp",
+        "file": "Anti Mage North Witchhunter.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
