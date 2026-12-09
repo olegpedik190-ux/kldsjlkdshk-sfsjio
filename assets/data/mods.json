@@ -19154,6 +19154,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Alchemist The Gold Digger",
+        "preview": "Alchemist The Gold Digger.webp",
+        "file": "Alchemist The Gold Digger.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
