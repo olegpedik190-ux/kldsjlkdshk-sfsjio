@@ -19238,6 +19238,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Ancient Apparition Primal Form",
+        "preview": "Ancient Apparition Primal Form.webp",
+        "file": "Ancient Apparition Primal Form.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
