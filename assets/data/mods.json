@@ -19224,6 +19224,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Ancient Apparition Gazzing Apparatus",
+        "preview": "Ancient Apparition Gazzing Apparatus.webp",
+        "file": "Ancient Apparition Gazzing Apparatus.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
