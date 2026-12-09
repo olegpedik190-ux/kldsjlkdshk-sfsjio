@@ -20316,6 +20316,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Crystal Maiden Persona Millennium Guardian",
+        "preview": "Crystal Maiden Persona Millennium Guardian.webp",
+        "file": "Crystal Maiden Persona Millennium Guardian.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
