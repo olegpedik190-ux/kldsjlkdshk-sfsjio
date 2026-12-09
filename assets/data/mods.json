@@ -21828,6 +21828,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Keeper of the Light Arcane Griffin Master",
+        "preview": "Keeper of the Light Arcane Griffin Master.webp",
+        "file": "Keeper of the Light Arcane Griffin Master.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
