@@ -20106,6 +20106,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Chaos Knight Realm Annihilator",
+        "preview": "Chaos Knight Realm Annihilator.webp",
+        "file": "Chaos Knight Realm Annihilator.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
