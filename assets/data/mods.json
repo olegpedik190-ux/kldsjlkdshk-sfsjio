@@ -19644,6 +19644,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Batrider Chestrider",
+        "preview": "Batrider Chestrider.webp",
+        "file": "Batrider Chestrider.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
