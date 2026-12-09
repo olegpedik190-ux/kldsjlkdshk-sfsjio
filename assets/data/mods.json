@@ -19924,6 +19924,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Bristleback Lost Ranger",
+        "preview": "Bristleback Lost Ranger.webp",
+        "file": "Bristleback Lost Ranger.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
