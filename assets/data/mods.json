@@ -19350,6 +19350,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Anti Mage Persona Valkyrie",
+        "preview": "Anti Mage Persona Valkyrie.webp",
+        "file": "Anti Mage Persona Valkyrie.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
