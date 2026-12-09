@@ -20862,6 +20862,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Disruptor Lightning Harbinger",
+        "preview": "Disruptor Lightning Harbinger.webp",
+        "file": "Disruptor Lightning Harbinger.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
