@@ -19882,6 +19882,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Brewmaster Zhu Bajie",
+        "preview": "Brewmaster Zhu Bajie.webp",
+        "file": "Brewmaster Zhu Bajie.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
