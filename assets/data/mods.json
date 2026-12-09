@@ -20974,6 +20974,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Dragon Knight Crimson Knight of Thorns",
+        "preview": "Dragon Knight Crimson Knight of Thorns.webp",
+        "file": "Dragon Knight Crimson Knight of Thorns.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
