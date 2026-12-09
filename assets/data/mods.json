@@ -19574,6 +19574,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Bane Parasitic Embrace",
+        "preview": "Bane Parasitic Embrace.webp",
+        "file": "Bane Parasitic Embrace.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
