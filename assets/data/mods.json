@@ -21366,6 +21366,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Enchantress Highlands Huntress",
+        "preview": "Enchantress Highlands Huntress.webp",
+        "file": "Enchantress Highlands Huntress.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
