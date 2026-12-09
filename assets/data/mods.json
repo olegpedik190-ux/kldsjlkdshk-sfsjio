@@ -19658,6 +19658,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Batrider Exploerer Magic Jungle",
+        "preview": "Batrider Exploerer Magic Jungle.webp",
+        "file": "Batrider Exploerer Magic Jungle.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
