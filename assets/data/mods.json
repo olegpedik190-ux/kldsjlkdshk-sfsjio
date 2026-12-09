@@ -20736,6 +20736,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Dazzle Witchcraft of Evil Eye",
+        "preview": "Dazzle Witchcraft of Evil Eye.webp",
+        "file": "Dazzle Witchcraft of Evil Eye.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
