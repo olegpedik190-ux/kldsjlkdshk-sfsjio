@@ -19980,6 +19980,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Broodmother Brood Carnivorous Mimicry",
+        "preview": "Broodmother Brood Carnivorous Mimicry.webp",
+        "file": "Broodmother Brood Carnivorous Mimicry.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
