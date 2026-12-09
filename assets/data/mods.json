@@ -19812,6 +19812,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Bloodseeker Wandering Demon",
+        "preview": "Bloodseeker Wandering Demon.webp",
+        "file": "Bloodseeker Wandering Demon.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
