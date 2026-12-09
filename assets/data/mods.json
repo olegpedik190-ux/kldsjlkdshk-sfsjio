@@ -21170,6 +21170,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Earth Spirit Natures Vigor",
+        "preview": "Earth Spirit Natures Vigor.webp",
+        "file": "Earth Spirit Natures Vigor.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
