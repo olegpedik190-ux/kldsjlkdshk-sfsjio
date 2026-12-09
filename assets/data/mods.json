@@ -21240,6 +21240,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Elder Titan Wreath of the Frostquake",
+        "preview": "Elder Titan Wreath of the Frostquake.webp",
+        "file": "Elder Titan Wreath of the Frostquake.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
