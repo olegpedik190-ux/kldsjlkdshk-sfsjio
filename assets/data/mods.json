@@ -19378,6 +19378,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Arc Warden Splinter of the Primordial Origin",
+        "preview": "Arc Warden Splinter of the Primordial Origin.webp",
+        "file": "Arc Warden Splinter of the Primordial Origin.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
