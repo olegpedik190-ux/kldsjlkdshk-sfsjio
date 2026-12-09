@@ -19952,6 +19952,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Broodmother Aranea Cucurbita",
+        "preview": "Broodmother Aranea Cucurbita.webp",
+        "file": "Broodmother Aranea Cucurbita.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
