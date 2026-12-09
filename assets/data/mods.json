@@ -19938,6 +19938,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Bristleback Primal Jade Tyrant",
+        "preview": "Bristleback Primal Jade Tyrant.webp",
+        "file": "Bristleback Primal Jade Tyrant.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
