@@ -21086,6 +21086,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Drow Ranger Sentinel of Forbidden Forest",
+        "preview": "Drow Ranger Sentinel of Forbidden Forest.webp",
+        "file": "Drow Ranger Sentinel of Forbidden Forest.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
