@@ -21772,6 +21772,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Juggernaut Horror of the Face Collector",
+        "preview": "Juggernaut Horror of the Face Collector.webp",
+        "file": "Juggernaut Horror of the Face Collector.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
