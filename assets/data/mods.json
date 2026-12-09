@@ -21478,6 +21478,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Grimstroke Gaoler of Restless Souls",
+        "preview": "Grimstroke Gaoler of Restless Souls.webp",
+        "file": "Grimstroke Gaoler of Restless Souls.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
