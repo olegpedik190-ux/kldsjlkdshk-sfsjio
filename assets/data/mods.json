@@ -21758,6 +21758,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Juggernaut Headhunters Legacy",
+        "preview": "Juggernaut Headhunters Legacy.webp",
+        "file": "Juggernaut Headhunters Legacy.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
