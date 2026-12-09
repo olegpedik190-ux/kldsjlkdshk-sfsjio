@@ -19308,6 +19308,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Anti Mage Monk of The Ancient Lands",
+        "preview": "Anti Mage Monk of The Ancient Lands.webp",
+        "file": "Anti Mage Monk of The Ancient Lands.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
