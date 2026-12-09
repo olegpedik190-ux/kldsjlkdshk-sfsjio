@@ -20078,6 +20078,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Centaur Warrunner Maze roar",
+        "preview": "Centaur Warrunner Maze roar.webp",
+        "file": "Centaur Warrunner Maze roar.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
