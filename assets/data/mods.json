@@ -21310,6 +21310,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Enchantress Caerula Silva",
+        "preview": "Enchantress Caerula Silva.webp",
+        "file": "Enchantress Caerula Silva.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
