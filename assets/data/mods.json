@@ -20400,6 +20400,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Dark Seer Dark Frost",
+        "preview": "Dark Seer Dark Frost.webp",
+        "file": "Dark Seer Dark Frost.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
