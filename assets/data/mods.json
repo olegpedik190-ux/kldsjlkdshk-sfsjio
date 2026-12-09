@@ -20274,6 +20274,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Crystal Maiden Monarch of the Frozen Moon",
+        "preview": "Crystal Maiden Monarch of the Frozen Moon.webp",
+        "file": "Crystal Maiden Monarch of the Frozen Moon.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
