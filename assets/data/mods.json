@@ -21688,6 +21688,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Hoodwink The Monarch of the Ironwood Grove",
+        "preview": "Hoodwink The Monarch of the Ironwood Grove.webp",
+        "file": "Hoodwink The Monarch of the Ironwood Grove.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
