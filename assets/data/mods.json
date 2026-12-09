@@ -20218,6 +20218,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Clockwerk Furnator",
+        "preview": "Clockwerk Furnator.webp",
+        "file": "Clockwerk Furnator.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
