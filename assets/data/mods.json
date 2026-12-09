@@ -20386,6 +20386,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Dark Seer Caped Beardy",
+        "preview": "Dark Seer Caped Beardy.webp",
+        "file": "Dark Seer Caped Beardy.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
