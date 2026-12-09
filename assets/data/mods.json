@@ -19532,6 +19532,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Bane Insectomorph",
+        "preview": "Bane Insectomorph.webp",
+        "file": "Bane Insectomorph.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
