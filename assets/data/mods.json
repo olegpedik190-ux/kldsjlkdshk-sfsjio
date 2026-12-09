@@ -19448,6 +19448,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Axe Overgrown Thorn",
+        "preview": "Axe Overgrown Thorn.webp",
+        "file": "Axe Overgrown Thorn.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
