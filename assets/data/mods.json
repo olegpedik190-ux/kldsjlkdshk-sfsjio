@@ -20288,6 +20288,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Crystal Maiden Moonsong Priestess",
+        "preview": "Crystal Maiden Moonsong Priestess.webp",
+        "file": "Crystal Maiden Moonsong Priestess.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
