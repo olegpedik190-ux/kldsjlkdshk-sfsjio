@@ -19518,6 +19518,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Bane Endless Nightmare",
+        "preview": "Bane Endless Nightmare.webp",
+        "file": "Bane Endless Nightmare.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
