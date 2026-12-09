@@ -20512,6 +20512,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Dark Willow Auroral Sprite",
+        "preview": "Dark Willow Auroral Sprite.webp",
+        "file": "Dark Willow Auroral Sprite.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
