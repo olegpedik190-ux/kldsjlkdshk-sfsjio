@@ -21394,6 +21394,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Enigma Abyss of Infinite Thought",
+        "preview": "Enigma Abyss of Infinite Thought.webp",
+        "file": "Enigma Abyss of Infinite Thought.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
