@@ -19098,6 +19098,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Alchemist Forbidden Alchemy",
+        "preview": "Alchemist Forbidden Alchemy.webp",
+        "file": "Alchemist Forbidden Alchemy.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
