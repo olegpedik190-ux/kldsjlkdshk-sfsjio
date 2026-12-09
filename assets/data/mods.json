@@ -20834,6 +20834,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Death Prophet Voodoo Priestess",
+        "preview": "Death Prophet Voodoo Priestess.webp",
+        "file": "Death Prophet Voodoo Priestess.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
