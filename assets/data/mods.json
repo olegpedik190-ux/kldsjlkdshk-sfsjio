@@ -19126,6 +19126,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Alchemist New Chieftain",
+        "preview": "Alchemist New Chieftain.webp",
+        "file": "Alchemist New Chieftain.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
