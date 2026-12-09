@@ -21268,6 +21268,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Ember Spirit Flame Walker",
+        "preview": "Ember Spirit Flame Walker.webp",
+        "file": "Ember Spirit Flame Walker.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
