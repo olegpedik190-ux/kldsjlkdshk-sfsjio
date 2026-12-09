@@ -20302,6 +20302,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Crystal Maiden Persona FiFi",
+        "preview": "Crystal Maiden Persona FiFi.webp",
+        "file": "Crystal Maiden Persona FiFi.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
