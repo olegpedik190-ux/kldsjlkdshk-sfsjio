@@ -20750,6 +20750,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Death Prophet Blood Rose",
+        "preview": "Death Prophet Blood Rose.webp",
+        "file": "Death Prophet Blood Rose.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
