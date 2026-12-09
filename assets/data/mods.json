@@ -21814,6 +21814,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Juggernaut Vestments of the Yurneros path",
+        "preview": "Juggernaut Vestments of the Yurneros path.webp",
+        "file": "Juggernaut Vestments of the Yurneros path.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
