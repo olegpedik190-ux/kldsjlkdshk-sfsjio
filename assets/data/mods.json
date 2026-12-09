@@ -20526,6 +20526,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Dark Willow Burglar of Wasp",
+        "preview": "Dark Willow Burglar of Wasp.webp",
+        "file": "Dark Willow Burglar of Wasp.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
