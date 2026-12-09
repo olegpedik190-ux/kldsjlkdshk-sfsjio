@@ -21506,6 +21506,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Grimstroke Mystic of Celestial Art",
+        "preview": "Grimstroke Mystic of Celestial Art.webp",
+        "file": "Grimstroke Mystic of Celestial Art.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
