@@ -21632,6 +21632,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Hoodwink Guardian of the jungle",
+        "preview": "Hoodwink Guardian of the jungle.webp",
+        "file": "Hoodwink Guardian of the jungle.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
