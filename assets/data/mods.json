@@ -20442,6 +20442,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Dark Seer Eye of the Magic Mirror",
+        "preview": "Dark Seer Eye of the Magic Mirror.webp",
+        "file": "Dark Seer Eye of the Magic Mirror.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
