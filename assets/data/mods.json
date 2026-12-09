@@ -19742,6 +19742,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Beastmaster King of Beasts",
+        "preview": "Beastmaster King of Beasts.webp",
+        "file": "Beastmaster King of Beasts.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
