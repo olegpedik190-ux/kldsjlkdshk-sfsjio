@@ -20680,6 +20680,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Dawnbreaker Star of Darkness",
+        "preview": "Dawnbreaker Star of Darkness.webp",
+        "file": "Dawnbreaker Star of Darkness.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
