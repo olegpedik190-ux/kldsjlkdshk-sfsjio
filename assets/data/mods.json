@@ -21548,6 +21548,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Gyrocopter Airborne Machete",
+        "preview": "Gyrocopter Airborne Machete.webp",
+        "file": "Gyrocopter Airborne Machete.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
