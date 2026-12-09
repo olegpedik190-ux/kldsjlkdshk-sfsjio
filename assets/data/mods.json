@@ -21254,6 +21254,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Ember Spirit Efrit Sultan",
+        "preview": "Ember Spirit Efrit Sultan.webp",
+        "file": "Ember Spirit Efrit Sultan.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
