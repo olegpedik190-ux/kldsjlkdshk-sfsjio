@@ -19196,6 +19196,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Ancient Apparition Frozen Crown",
+        "preview": "Ancient Apparition Frozen Crown.webp",
+        "file": "Ancient Apparition Frozen Crown.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
