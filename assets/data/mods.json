@@ -21002,6 +21002,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Dragon Knight Guardian of the Rising Dragon Temple",
+        "preview": "Dragon Knight Guardian of the Rising Dragon Temple.webp",
+        "file": "Dragon Knight Guardian of the Rising Dragon Temple.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
