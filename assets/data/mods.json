@@ -21100,6 +21100,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Drow Ranger Shooting Stars",
+        "preview": "Drow Ranger Shooting Stars.webp",
+        "file": "Drow Ranger Shooting Stars.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
