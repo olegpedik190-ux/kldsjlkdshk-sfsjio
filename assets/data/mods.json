@@ -19364,6 +19364,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Arc Warden Rover",
+        "preview": "Arc Warden Rover.webp",
+        "file": "Arc Warden Rover.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
