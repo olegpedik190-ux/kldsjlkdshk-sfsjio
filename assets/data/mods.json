@@ -19070,6 +19070,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Abaddon Wandering Poet",
+        "preview": "Abaddon Wandering Poet.webp",
+        "file": "Abaddon Wandering Poet.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
