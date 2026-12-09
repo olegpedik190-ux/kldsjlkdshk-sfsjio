@@ -21576,6 +21576,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Gyrocopter Firebreathing Jetrod",
+        "preview": "Gyrocopter Firebreathing Jetrod.webp",
+        "file": "Gyrocopter Firebreathing Jetrod.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
