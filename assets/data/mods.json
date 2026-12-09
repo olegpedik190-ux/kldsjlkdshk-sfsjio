@@ -20498,6 +20498,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Dark Seer Sun god",
+        "preview": "Dark Seer Sun god.webp",
+        "file": "Dark Seer Sun god.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
