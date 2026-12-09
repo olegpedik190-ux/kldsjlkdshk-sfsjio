@@ -21520,6 +21520,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Grimstroke Shackles of Punishment",
+        "preview": "Grimstroke Shackles of Punishment.webp",
+        "file": "Grimstroke Shackles of Punishment.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
