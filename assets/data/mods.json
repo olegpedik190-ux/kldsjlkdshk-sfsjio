@@ -21450,6 +21450,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Grimstroke Ancient Dark Portraitist",
+        "preview": "Grimstroke Ancient Dark Portraitist.webp",
+        "file": "Grimstroke Ancient Dark Portraitist.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
