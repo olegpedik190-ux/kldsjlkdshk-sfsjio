@@ -19896,6 +19896,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Bristleback Bb Crystal Bristle",
+        "preview": "Bristleback Bb Crystal Bristle.webp",
+        "file": "Bristleback Bb Crystal Bristle.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
