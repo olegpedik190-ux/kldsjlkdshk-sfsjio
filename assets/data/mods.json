@@ -21800,6 +21800,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Juggernaut KOMUSO",
+        "preview": "Juggernaut KOMUSO.webp",
+        "file": "Juggernaut KOMUSO.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
