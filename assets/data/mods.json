@@ -21646,6 +21646,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Hoodwink Mushroom rainbow",
+        "preview": "Hoodwink Mushroom rainbow.webp",
+        "file": "Hoodwink Mushroom rainbow.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
