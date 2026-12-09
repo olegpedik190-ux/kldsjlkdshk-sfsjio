@@ -20876,6 +20876,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Disruptor Rat King Knight",
+        "preview": "Disruptor Rat King Knight.webp",
+        "file": "Disruptor Rat King Knight.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
