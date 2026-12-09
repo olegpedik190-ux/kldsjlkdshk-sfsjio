@@ -20470,6 +20470,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Dark Seer Interdimensional Stargazer",
+        "preview": "Dark Seer Interdimensional Stargazer.webp",
+        "file": "Dark Seer Interdimensional Stargazer.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
