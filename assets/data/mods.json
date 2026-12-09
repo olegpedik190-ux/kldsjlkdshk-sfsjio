@@ -21156,6 +21156,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Earth Spirit Monk of the Lost Mountains (rework)",
+        "preview": "Earth Spirit Monk of the Lost Mountains rework.webp",
+        "file": "Earth Spirit Monk of the Lost Mountains rework.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
