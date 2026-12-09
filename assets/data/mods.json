@@ -21352,6 +21352,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Enchantress Headland Huntress",
+        "preview": "Enchantress Headland Huntress.webp",
+        "file": "Enchantress Headland Huntress.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
