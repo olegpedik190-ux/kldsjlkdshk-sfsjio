@@ -19336,6 +19336,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Anti Mage Obliterator of Magic",
+        "preview": "Anti Mage Obliterator of Magic.webp",
+        "file": "Anti Mage Obliterator of Magic.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
