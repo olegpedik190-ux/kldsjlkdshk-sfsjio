@@ -21114,6 +21114,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Drow Ranger Snowranger",
+        "preview": "Drow Ranger Snowranger.webp",
+        "file": "Drow Ranger Snowranger.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
