@@ -19966,6 +19966,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Broodmother Ardalan Ambusher",
+        "preview": "Broodmother Ardalan Ambusher.webp",
+        "file": "Broodmother Ardalan Ambusher.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
