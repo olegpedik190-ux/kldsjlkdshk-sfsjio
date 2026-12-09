@@ -20610,6 +20610,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Dark Willow The Duskbloom Trickster",
+        "preview": "Dark Willow The Duskbloom Trickster.webp",
+        "file": "Dark Willow The Duskbloom Trickster.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
