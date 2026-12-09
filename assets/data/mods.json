@@ -20694,6 +20694,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Dawnbreaker Starlight Protector",
+        "preview": "Dawnbreaker Starlight Protector.webp",
+        "file": "Dawnbreaker Starlight Protector.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
