@@ -19434,6 +19434,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Axe East Dragon",
+        "preview": "Axe East Dragon.webp",
+        "file": "Axe East Dragon.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
