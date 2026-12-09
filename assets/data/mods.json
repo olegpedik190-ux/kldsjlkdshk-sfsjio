@@ -20358,6 +20358,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Crystal Maiden Winterborn witch",
+        "preview": "Crystal Maiden Winterborn witch.webp",
+        "file": "Crystal Maiden Winterborn witch.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
