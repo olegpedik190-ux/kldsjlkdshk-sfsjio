@@ -20134,6 +20134,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Clinkz Demonic Hierophant",
+        "preview": "Clinkz Demonic Hierophant.webp",
+        "file": "Clinkz Demonic Hierophant.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
