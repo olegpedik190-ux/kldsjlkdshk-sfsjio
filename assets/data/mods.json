@@ -21744,6 +21744,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Jakiro Roar of Steel",
+        "preview": "Jakiro Roar of Steel.webp",
+        "file": "Jakiro Roar of Steel.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
