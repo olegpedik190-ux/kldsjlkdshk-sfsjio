@@ -21618,6 +21618,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Hoodwink Ghost of Olden Oakwoods",
+        "preview": "Hoodwink Ghost of Olden Oakwoods.webp",
+        "file": "Hoodwink Ghost of Olden Oakwoods.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
