@@ -20260,6 +20260,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Clockwerk Soul of Steam",
+        "preview": "Clockwerk Soul of Steam.webp",
+        "file": "Clockwerk Soul of Steam.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
