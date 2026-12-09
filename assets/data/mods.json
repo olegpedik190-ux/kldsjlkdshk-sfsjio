@@ -21786,6 +21786,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Juggernaut Jugg Serpentine Guard",
+        "preview": "Juggernaut Jugg Serpentine Guard.webp",
+        "file": "Juggernaut Jugg Serpentine Guard.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
