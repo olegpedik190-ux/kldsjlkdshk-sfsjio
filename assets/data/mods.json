@@ -20624,6 +20624,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Dark Willow Whisperbloom",
+        "preview": "Dark Willow Whisperbloom.webp",
+        "file": "Dark Willow Whisperbloom.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
