@@ -21142,6 +21142,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Earth Spirit Earthbound Soul",
+        "preview": "Earth Spirit Earthbound Soul.webp",
+        "file": "Earth Spirit Earthbound Soul.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
