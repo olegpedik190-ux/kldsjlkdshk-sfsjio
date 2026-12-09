@@ -21716,6 +21716,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Huskar Rakshasas wrath",
+        "preview": "Huskar Rakshasas wrath.webp",
+        "file": "Huskar Rakshasas wrath.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
