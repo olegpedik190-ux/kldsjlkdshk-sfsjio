@@ -20904,6 +20904,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Doom Bringer of troubles",
+        "preview": "Doom Bringer of troubles.webp",
+        "file": "Doom Bringer of troubles.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
