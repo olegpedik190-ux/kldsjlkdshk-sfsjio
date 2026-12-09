@@ -20722,6 +20722,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Dazzle Trapping of the Secret",
+        "preview": "Dazzle Trapping of the Secret.webp",
+        "file": "Dazzle Trapping of the Secret.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
