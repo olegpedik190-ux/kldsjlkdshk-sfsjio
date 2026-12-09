@@ -20148,6 +20148,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Clinkz Herald of Ragnarok",
+        "preview": "Clinkz Herald of Ragnarok.webp",
+        "file": "Clinkz Herald of Ragnarok.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
