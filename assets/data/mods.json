@@ -20428,6 +20428,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Dark Seer Endless Gaze",
+        "preview": "Dark Seer Endless Gaze.webp",
+        "file": "Dark Seer Endless Gaze.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
