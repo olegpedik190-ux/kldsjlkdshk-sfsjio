@@ -21884,6 +21884,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Keeper of the Light Spirit of Nature",
+        "preview": "Keeper of the Light Spirit of Nature.webp",
+        "file": "Keeper of the Light Spirit of Nature.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
