@@ -19210,6 +19210,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Ancient Apparition Frozen Throne",
+        "preview": "Ancient Apparition Frozen Throne.webp",
+        "file": "Ancient Apparition Frozen Throne.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
