@@ -22752,6 +22752,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Mars Chieftain of broken skull",
+        "preview": "Mars Chieftain of broken skull.webp",
+        "file": "Mars Chieftain of broken skull.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
