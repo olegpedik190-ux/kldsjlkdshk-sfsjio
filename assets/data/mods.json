@@ -22934,6 +22934,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Meepo New Years elf",
+        "preview": "Meepo New Years elf.webp",
+        "file": "Meepo New Years elf.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
