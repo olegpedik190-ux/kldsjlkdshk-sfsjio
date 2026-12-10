@@ -22878,6 +22878,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Meepo Dwarf",
+        "preview": "Meepo Dwarf.webp",
+        "file": "Meepo Dwarf.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
