@@ -22556,6 +22556,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Lycan Scavenger",
+        "preview": "Lycan Scavenger.webp",
+        "file": "Lycan Scavenger.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
