@@ -22248,6 +22248,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Lich Icebound King",
+        "preview": "Lich Icebound King.webp",
+        "file": "Lich Icebound King.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
