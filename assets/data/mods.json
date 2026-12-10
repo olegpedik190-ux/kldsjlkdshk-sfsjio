@@ -22612,6 +22612,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Marci Crystalline Dragon",
+        "preview": "Marci Crystalline Dragon.webp",
+        "file": "Marci Crystalline Dragon.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
