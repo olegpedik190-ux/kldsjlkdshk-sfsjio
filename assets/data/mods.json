@@ -22346,6 +22346,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Lifestealer Merciless Lizard",
+        "preview": "Lifestealer Merciless Lizard.webp",
+        "file": "Lifestealer Merciless Lizard.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
