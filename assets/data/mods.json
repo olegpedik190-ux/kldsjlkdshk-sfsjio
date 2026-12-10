@@ -23004,6 +23004,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Monkey King Nefrit King",
+        "preview": "Monkey King Nefrit King.webp",
+        "file": "Monkey King Nefrit King.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
