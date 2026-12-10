@@ -22948,6 +22948,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Meepo Prancing Lion",
+        "preview": "Meepo Prancing Lion.webp",
+        "file": "Meepo Prancing Lion.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
