@@ -22584,6 +22584,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Magnus Dwarven Blacksmith",
+        "preview": "Magnus Dwarven Blacksmith.webp",
+        "file": "Magnus Dwarven Blacksmith.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
