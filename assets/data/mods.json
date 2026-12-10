@@ -22178,6 +22178,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Leshrac Elder Soul Warden",
+        "preview": "Leshrac Elder Soul Warden.webp",
+        "file": "Leshrac Elder Soul Warden.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
