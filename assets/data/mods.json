@@ -22920,6 +22920,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Meepo Loong Recluse",
+        "preview": "Meepo Loong Recluse.webp",
+        "file": "Meepo Loong Recluse.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
