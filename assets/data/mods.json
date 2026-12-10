@@ -22598,6 +22598,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Marci Combat Maid",
+        "preview": "Marci Combat Maid.webp",
+        "file": "Marci Combat Maid.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
