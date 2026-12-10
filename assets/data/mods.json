@@ -22444,6 +22444,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Lion Cursecarved Relics",
+        "preview": "Lion Cursecarved Relics.webp",
+        "file": "Lion Cursecarved Relics.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
