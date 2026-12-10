@@ -21926,6 +21926,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Anti Mage Persona Silverblade Executioner",
+        "preview": "Anti Mage Persona Silverblade Executioner.webp",
+        "file": "Anti Mage Persona Silverblade Executioner.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
