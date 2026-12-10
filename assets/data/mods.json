@@ -22808,6 +22808,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Mars Lava Gladiator",
+        "preview": "Mars Lava Gladiator.webp",
+        "file": "Mars Lava Gladiator.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
