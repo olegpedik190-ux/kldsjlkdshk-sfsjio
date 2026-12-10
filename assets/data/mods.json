@@ -22318,6 +22318,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Lifestealer LS Oni soul stealer",
+        "preview": "Lifestealer LS Oni soul stealer.webp",
+        "file": "Lifestealer LS Oni soul stealer.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
