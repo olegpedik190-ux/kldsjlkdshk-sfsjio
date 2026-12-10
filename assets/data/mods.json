@@ -22500,6 +22500,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Lone Druid Northland Wander",
+        "preview": "Lone Druid Northland Wander.webp",
+        "file": "Lone Druid Northland Wander.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
