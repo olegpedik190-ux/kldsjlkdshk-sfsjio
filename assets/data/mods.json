@@ -22276,6 +22276,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Lifestealer Fungal Frenzy",
+        "preview": "Lifestealer Fungal Frenzy.webp",
+        "file": "Lifestealer Fungal Frenzy.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
