@@ -22122,6 +22122,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Legion Commander Guardian of Valhalla",
+        "preview": "Legion Commander Guardian of Valhalla.webp",
+        "file": "Legion Commander Guardian of Valhalla.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
