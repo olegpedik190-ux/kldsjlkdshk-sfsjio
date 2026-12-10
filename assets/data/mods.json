@@ -22850,6 +22850,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Medusa Gorgona",
+        "preview": "Medusa Gorgona.webp",
+        "file": "Medusa Gorgona.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
