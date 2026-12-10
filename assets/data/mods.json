@@ -22472,6 +22472,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Lion Jade Demonhunter",
+        "preview": "Lion Jade Demonhunter.webp",
+        "file": "Lion Jade Demonhunter.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
