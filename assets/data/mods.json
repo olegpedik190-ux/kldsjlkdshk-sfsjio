@@ -22290,6 +22290,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Lifestealer LC Ghoul",
+        "preview": "Lifestealer LC Ghoul.webp",
+        "file": "Lifestealer LC Ghoul.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
