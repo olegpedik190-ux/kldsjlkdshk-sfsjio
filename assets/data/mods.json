@@ -22794,6 +22794,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Mars Kings Heroism",
+        "preview": "Mars Kings Heroism.webp",
+        "file": "Mars Kings Heroism.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
