@@ -22332,6 +22332,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Lifestealer LS Parasitic Infestation",
+        "preview": "Lifestealer LS Parasitic Infestation.webp",
+        "file": "Lifestealer LS Parasitic Infestation.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
