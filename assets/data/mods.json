@@ -22738,6 +22738,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Mars Captain Redbeard",
+        "preview": "Mars Captain Redbeard.webp",
+        "file": "Mars Captain Redbeard.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
