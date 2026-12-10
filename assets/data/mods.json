@@ -22206,6 +22206,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Leshrac Guardian of the Moon Clan",
+        "preview": "Leshrac Guardian of the Moon Clan.webp",
+        "file": "Leshrac Guardian of the Moon Clan.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
