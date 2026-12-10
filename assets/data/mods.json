@@ -22234,6 +22234,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Lich Bloodbound",
+        "preview": "Lich Bloodbound.webp",
+        "file": "Lich Bloodbound.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
