@@ -23018,6 +23018,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Monkey King Trickster MonkeyKing",
+        "preview": "Monkey King Trickster MonkeyKing.webp",
+        "file": "Monkey King Trickster MonkeyKing.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
