@@ -22108,6 +22108,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Legion Commander Gryphonwing Knight",
+        "preview": "Legion Commander Gryphonwing Knight.webp",
+        "file": "Legion Commander Gryphonwing Knight.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
