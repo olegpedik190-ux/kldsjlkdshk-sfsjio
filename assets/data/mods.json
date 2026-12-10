@@ -22696,6 +22696,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Marci Tempest Fury",
+        "preview": "Marci Tempest Fury.webp",
+        "file": "Marci Tempest Fury.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
