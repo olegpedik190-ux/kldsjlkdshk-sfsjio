@@ -22486,6 +22486,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Lone Druid Lone Bigfoot",
+        "preview": "Lone Druid Lone Bigfoot.webp",
+        "file": "Lone Druid Lone Bigfoot.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
