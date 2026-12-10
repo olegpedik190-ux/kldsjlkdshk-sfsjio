@@ -22962,6 +22962,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Meepo Restless Mortician",
+        "preview": "Meepo Restless Mortician.webp",
+        "file": "Meepo Restless Mortician.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
