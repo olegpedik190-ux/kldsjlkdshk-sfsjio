@@ -22668,6 +22668,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Marci Muse of Nightsilver",
+        "preview": "Marci Muse of Nightsilver.webp",
+        "file": "Marci Muse of Nightsilver.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
