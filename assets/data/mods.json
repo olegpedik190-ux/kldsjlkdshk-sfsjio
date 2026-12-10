@@ -22080,6 +22080,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Legion Commander Bloodscion Commander",
+        "preview": "Legion Commander Bloodscion Commander.webp",
+        "file": "Legion Commander Bloodscion Commander.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
