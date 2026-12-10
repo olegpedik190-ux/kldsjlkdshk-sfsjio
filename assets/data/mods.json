@@ -22766,6 +22766,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Mars Fury of War God",
+        "preview": "Mars Fury of War God.webp",
+        "file": "Mars Fury of War God.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
