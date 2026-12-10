@@ -21968,6 +21968,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Gyrocopter Grandpas Firebreathing Jetrod",
+        "preview": "Gyrocopter Grandpas Firebreathing Jetrod.webp",
+        "file": "Gyrocopter Grandpas Firebreathing Jetrod.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
