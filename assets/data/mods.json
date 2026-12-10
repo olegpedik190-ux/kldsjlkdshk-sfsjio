@@ -22528,6 +22528,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Lycan Hell Lone Wolf Fenrir",
+        "preview": "Lycan Hell Lone Wolf Fenrir.webp",
+        "file": "Lycan Hell Lone Wolf Fenrir.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
