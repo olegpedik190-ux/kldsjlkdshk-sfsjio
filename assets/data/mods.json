@@ -22724,6 +22724,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Mars Anarchy Kingpin",
+        "preview": "Mars Anarchy Kingpin.webp",
+        "file": "Mars Anarchy Kingpin.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
