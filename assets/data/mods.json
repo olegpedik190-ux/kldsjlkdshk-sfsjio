@@ -22640,6 +22640,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Marci Kawaii Brawler",
+        "preview": "Marci Kawaii Brawler.webp",
+        "file": "Marci Kawaii Brawler.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
