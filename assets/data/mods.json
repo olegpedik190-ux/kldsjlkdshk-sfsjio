@@ -21982,6 +21982,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Kez The Feathered Monk",
+        "preview": "Kez The Feathered Monk.webp",
+        "file": "Kez The Feathered Monk.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
