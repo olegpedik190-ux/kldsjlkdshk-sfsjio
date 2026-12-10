@@ -22150,6 +22150,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Legion Commander Valkyrie of the Remains",
+        "preview": "Legion Commander Valkyrie of the Remains.webp",
+        "file": "Legion Commander Valkyrie of the Remains.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
