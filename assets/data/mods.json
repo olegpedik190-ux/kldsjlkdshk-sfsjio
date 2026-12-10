@@ -22360,6 +22360,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Lifestealer Ruined Flayer",
+        "preview": "Lifestealer Ruined Flayer.webp",
+        "file": "Lifestealer Ruined Flayer.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
