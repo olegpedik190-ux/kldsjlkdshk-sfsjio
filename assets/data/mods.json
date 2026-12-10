@@ -22542,6 +22542,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Lycan Savage Beast",
+        "preview": "Lycan Savage Beast.webp",
+        "file": "Lycan Savage Beast.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
