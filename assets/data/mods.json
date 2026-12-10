@@ -22164,6 +22164,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Leshrac Blooming Rage",
+        "preview": "Leshrac Blooming Rage.webp",
+        "file": "Leshrac Blooming Rage.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
