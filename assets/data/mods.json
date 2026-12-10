@@ -22066,6 +22066,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Legion Commander Ascension of Bronze",
+        "preview": "Legion Commander Ascension of Bronze.webp",
+        "file": "Legion Commander Ascension of Bronze.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
