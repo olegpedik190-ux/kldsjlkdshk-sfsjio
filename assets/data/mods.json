@@ -22976,6 +22976,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Meepo Voodoo",
+        "preview": "Meepo Voodoo.webp",
+        "file": "Meepo Voodoo.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
