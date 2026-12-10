@@ -22304,6 +22304,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Lifestealer LS Hound of the Forgotten Ruins",
+        "preview": "Lifestealer LS Hound of the Forgotten Ruins.webp",
+        "file": "Lifestealer LS Hound of the Forgotten Ruins.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
