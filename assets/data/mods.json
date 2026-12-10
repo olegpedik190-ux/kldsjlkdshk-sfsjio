@@ -22136,6 +22136,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Legion Commander Satanic Dualist",
+        "preview": "Legion Commander Satanic Dualist.webp",
+        "file": "Legion Commander Satanic Dualist.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
