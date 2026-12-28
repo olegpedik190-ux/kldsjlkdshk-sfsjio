@@ -27232,6 +27232,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Windranger WR Little Red Riding Hood",
+        "preview": "Windranger WR Little Red Riding Hood.webp",
+        "file": "Windranger WR Little Red Riding Hood.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
