@@ -26056,6 +26056,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Sven Endless Rage",
+        "preview": "Sven Endless Rage.webp",
+        "file": "Sven Endless Rage.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
