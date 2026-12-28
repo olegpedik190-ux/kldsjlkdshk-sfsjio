@@ -25720,6 +25720,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Snapfire Wasteland Rattler",
+        "preview": "Snapfire Wasteland Rattler.webp",
+        "file": "Snapfire Wasteland Rattler.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
