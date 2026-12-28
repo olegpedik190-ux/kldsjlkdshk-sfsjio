@@ -28349,6 +28349,20 @@
         "meta": {
           "date": 1798391238
         }
+      },
+      {
+        "name": "Timbersaw Pursuer",
+        "preview": "Timbersaw Pursuer.webp",
+        "file": "Timbersaw Pursuer.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
