@@ -26196,6 +26196,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Techies Alien Tech",
+        "preview": "Techies Alien Tech.webp",
+        "file": "Techies Alien Tech.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
