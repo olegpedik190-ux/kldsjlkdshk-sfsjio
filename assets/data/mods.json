@@ -23116,6 +23116,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Naga Siren Fellstrath Serpent",
+        "preview": "Naga Siren Fellstrath Serpent.webp",
+        "file": "Naga Siren Fellstrath Serpent.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
