@@ -25930,6 +25930,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Storm Spirit Amethist",
+        "preview": "Storm Spirit Amethist.webp",
+        "file": "Storm Spirit Amethist.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
