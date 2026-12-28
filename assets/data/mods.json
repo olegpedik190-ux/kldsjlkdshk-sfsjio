@@ -26714,6 +26714,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Underlord Abyssal Cuirass",
+        "preview": "Underlord Abyssal Cuirass.webp",
+        "file": "Underlord Abyssal Cuirass.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
