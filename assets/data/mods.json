@@ -25832,6 +25832,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Spectre Queen of the Silent Wings",
+        "preview": "Spectre Queen of the Silent Wings.webp",
+        "file": "Spectre Queen of the Silent Wings.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
