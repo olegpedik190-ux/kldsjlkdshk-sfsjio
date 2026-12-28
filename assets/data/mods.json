@@ -25580,6 +25580,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Slark The Shipwreck Syndicate",
+        "preview": "Slark The Shipwreck Syndicate.webp",
+        "file": "Slark The Shipwreck Syndicate.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
