@@ -27134,6 +27134,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Void Spirit Korumite Artistry",
+        "preview": "Void Spirit Korumite Artistry.webp",
+        "file": "Void Spirit Korumite Artistry.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
