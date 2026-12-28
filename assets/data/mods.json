@@ -23858,6 +23858,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Outworld Destroyer Sphinx of Druud",
+        "preview": "Outworld Destroyer Sphinx of Druud.webp",
+        "file": "Outworld Destroyer Sphinx of Druud.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
