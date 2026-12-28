@@ -36650,6 +36650,24 @@
         "meta": {
           "date": 1797880241
         }
+      },
+      {
+        "name": "White Candy Hud",
+        "preview": "White Candy Hud.webp",
+        "file": "White Candy Hud.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "gbc"
+          },
+          {
+            "type": "source",
+            "url": "https://vpkgod.github.io/dota-hud-studio/"
+          }
+        ],
+        "meta": {
+          "date": 1797880241
+        }
       }
     ],
     "high-five": [
