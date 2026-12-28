@@ -25090,6 +25090,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Riki Junk Rat",
+        "preview": "Riki Junk Rat.webp",
+        "file": "Riki Junk Rat.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
