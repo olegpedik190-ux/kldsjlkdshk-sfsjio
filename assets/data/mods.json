@@ -25216,6 +25216,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Rubick Jokers trap",
+        "preview": "Rubick Jokers trap.webp",
+        "file": "Rubick Jokers trap.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
