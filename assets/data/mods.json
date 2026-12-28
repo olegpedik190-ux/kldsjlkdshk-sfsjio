@@ -26588,6 +26588,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Troll Warlord Aztec Warrior",
+        "preview": "Troll Warlord Aztec Warrior.webp",
+        "file": "Troll Warlord Aztec Warrior.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
