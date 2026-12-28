@@ -27817,6 +27817,20 @@
         "meta": {
           "date": 1797498245
         }
+      },
+      {
+        "name": "Legion Commander Skin",
+        "preview": "Legion Commander Skin.webp",
+        "file": "Legion Commander Skin.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Verso Dessendre"
+          }
+        ],
+        "meta": {
+          "date": 1797498245
+        }
       }
     ],
     "shaders": [
