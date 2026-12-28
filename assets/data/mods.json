@@ -28110,6 +28110,24 @@
         "meta": {
           "date": 1798059540
         }
+      },
+      {
+        "name": "Storm Spirit Raiden",
+        "preview": "Storm Spirit Raiden.webp",
+        "file": "Storm Spirit Raiden.zip",
+        "tags": {
+          "effects": true,
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1798059585
+        }
       }
     ],
     "shaders": [
