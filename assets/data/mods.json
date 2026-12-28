@@ -24964,6 +24964,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Razor Slardars bastard",
+        "preview": "Razor Slardars bastard.webp",
+        "file": "Razor Slardars bastard.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
