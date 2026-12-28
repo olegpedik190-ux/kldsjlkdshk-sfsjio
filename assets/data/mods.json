@@ -25104,6 +25104,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Riki Moonshadow Bandit",
+        "preview": "Riki Moonshadow Bandit.webp",
+        "file": "Riki Moonshadow Bandit.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
