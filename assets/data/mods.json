@@ -25818,6 +25818,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Sniper Toxic Dust Ravager",
+        "preview": "Sniper Toxic Dust Ravager.webp",
+        "file": "Sniper Toxic Dust Ravager.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
