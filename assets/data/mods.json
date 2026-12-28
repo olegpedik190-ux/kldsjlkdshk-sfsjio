@@ -23802,6 +23802,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Outworld Destroyer Galactic Godking",
+        "preview": "Outworld Destroyer Galactic Godking.webp",
+        "file": "Outworld Destroyer Galactic Godking.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
