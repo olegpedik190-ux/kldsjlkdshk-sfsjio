@@ -24838,6 +24838,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Queen of Pain Crimson Matriarch",
+        "preview": "Queen of Pain Crimson Matriarch.webp",
+        "file": "Queen of Pain Crimson Matriarch.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
