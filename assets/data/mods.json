@@ -25272,6 +25272,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Sand King Aztec warrior",
+        "preview": "Sand King Aztec warrior.webp",
+        "file": "Sand King Aztec warrior.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
