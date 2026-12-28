@@ -28299,6 +28299,24 @@
         "meta": {
           "date": 1798304163
         }
+      },
+      {
+        "name": "Kez Rimuru Tempest",
+        "preview": "Kez Rimuru Tempest.webp",
+        "file": "Kez Rimuru Tempest.zip",
+        "tags": {
+          "effects": true,
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "NahuiToSay"
+          }
+        ],
+        "meta": {
+          "date": 1798305328
+        }
       }
     ],
     "shaders": [
