@@ -23886,6 +23886,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Pangolier Brolly Brawler",
+        "preview": "Pangolier Brolly Brawler.webp",
+        "file": "Pangolier Brolly Brawler.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
