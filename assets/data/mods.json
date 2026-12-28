@@ -27934,6 +27934,20 @@
         "meta": {
           "date": 1797880241
         }
+      },
+      {
+        "name": "Spirit Breaker Zhiguli",
+        "preview": "Spirit Breaker Zhiguli.webp",
+        "file": "Spirit Breaker Zhiguli.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Ametist1337"
+          }
+        ],
+        "meta": {
+          "date": 1797880241
+        }
       }
     ],
     "shaders": [
