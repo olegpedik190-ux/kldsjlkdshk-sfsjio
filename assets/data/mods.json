@@ -28335,6 +28335,20 @@
         "meta": {
           "date": 1798309297
         }
+      },
+      {
+        "name": "Juggernaut Red String",
+        "preview": "Juggernaut Red String.webp",
+        "file": "Juggernaut Red String.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Mirik522"
+          }
+        ],
+        "meta": {
+          "date": 1798391238
+        }
       }
     ],
     "shaders": [
