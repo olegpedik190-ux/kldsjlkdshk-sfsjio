@@ -26322,6 +26322,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Templar Assassin Zombie Girl",
+        "preview": "Templar Assassin Zombie Girl.webp",
+        "file": "Templar Assassin Zombie Girl.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
