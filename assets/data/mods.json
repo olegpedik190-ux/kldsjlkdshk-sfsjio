@@ -26462,6 +26462,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Timbersaw Gardener of the Haunted House",
+        "preview": "Timbersaw Gardener of the Haunted House.webp",
+        "file": "Timbersaw Gardener of the Haunted House.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
