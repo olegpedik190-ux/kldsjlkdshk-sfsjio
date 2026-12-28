@@ -26084,6 +26084,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Sven Lord of the North",
+        "preview": "Sven Lord of the North.webp",
+        "file": "Sven Lord of the North.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
