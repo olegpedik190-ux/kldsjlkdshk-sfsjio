@@ -25986,6 +25986,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Storm Spirit Tengu Stormspirit",
+        "preview": "Storm Spirit Tengu Stormspirit.webp",
+        "file": "Storm Spirit Tengu Stormspirit.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
