@@ -27885,6 +27885,24 @@
         "meta": {
           "date": 1797674044
         }
+      },
+      {
+        "name": "Shadow Demon Devil Shaman",
+        "preview": "Shadow Demon Devil Shaman.webp",
+        "file": "Shadow Demon Devil Shaman.zip",
+        "tags": {
+          "icons": true,
+          "effects": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "lunarwasdeleted"
+          }
+        ],
+        "meta": {
+          "date": 1797880256
+        }
       }
     ],
     "shaders": [
