@@ -26644,6 +26644,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Tusk Arctic Excavator",
+        "preview": "Tusk Arctic Excavator.webp",
+        "file": "Tusk Arctic Excavator.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
