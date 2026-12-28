@@ -28247,6 +28247,23 @@
         "meta": {
           "date": 1798227198
         }
+      },
+      {
+        "name": "Shadow Fiend Bukaki Zxc",
+        "preview": "Shadow Fiend Bukaki Zxc.webp",
+        "file": "Shadow Fiend Bukaki Zxc.zip",
+        "tags": {
+          "effects": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "Mirik522"
+          }
+        ],
+        "meta": {
+          "date": 1798227198
+        }
       }
     ],
     "shaders": [
