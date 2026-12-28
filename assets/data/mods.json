@@ -35942,6 +35942,27 @@
         "meta": {
           "date": 1796883408
         }
+      },
+      {
+        "name": "Milky Pink Match Accept Popup",
+        "preview": "Milky Pink Match Accept Popup.webp",
+        "file": "Milky Pink Match Accept Popup.zip",
+        "links": [
+          {
+            "type": "modded",
+            "url": "шемле"
+          },
+          {
+            "type": "author",
+            "url": "cursedseizures"
+          }
+        ],
+        "meta": {
+          "date": 1796912640
+        },
+        "tags": {
+          "css": true
+        }
       }
     ],
     "huds": [
