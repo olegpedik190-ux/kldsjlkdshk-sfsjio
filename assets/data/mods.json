@@ -24138,6 +24138,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Phantom Assassin Persona Shadows Fang",
+        "preview": "Phantom Assassin Persona Shadows Fang.webp",
+        "file": "Phantom Assassin Persona Shadows Fang.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
