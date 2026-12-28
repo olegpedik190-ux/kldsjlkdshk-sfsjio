@@ -26616,6 +26616,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Troll Warlord Deadbeat",
+        "preview": "Troll Warlord Deadbeat.webp",
+        "file": "Troll Warlord Deadbeat.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
