@@ -26798,6 +26798,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Undying Carnivorous Parasitism",
+        "preview": "Undying Carnivorous Parasitism.webp",
+        "file": "Undying Carnivorous Parasitism.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
