@@ -23256,6 +23256,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Necrophos Plague doctor",
+        "preview": "Necrophos Plague doctor.webp",
+        "file": "Necrophos Plague doctor.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
