@@ -25132,6 +25132,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Ringmaster Cyber Curator",
+        "preview": "Ringmaster Cyber Curator.webp",
+        "file": "Ringmaster Cyber Curator.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
