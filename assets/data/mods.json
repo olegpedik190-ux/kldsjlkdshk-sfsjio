@@ -27274,6 +27274,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Witch Doctor Eye of a Thousand Spells",
+        "preview": "Witch Doctor Eye of a Thousand Spells.webp",
+        "file": "Witch Doctor Eye of a Thousand Spells.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
