@@ -23844,6 +23844,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Outworld Destroyer Immortal Reaper",
+        "preview": "Outworld Destroyer Immortal Reaper.webp",
+        "file": "Outworld Destroyer Immortal Reaper.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
