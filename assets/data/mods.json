@@ -24418,6 +24418,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Puck Infinity Jelly",
+        "preview": "Puck Infinity Jelly.webp",
+        "file": "Puck Infinity Jelly.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
