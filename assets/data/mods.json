@@ -25636,6 +25636,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Snapfire Royal Blue Witch",
+        "preview": "Snapfire Royal Blue Witch.webp",
+        "file": "Snapfire Royal Blue Witch.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
