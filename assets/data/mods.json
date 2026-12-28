@@ -26070,6 +26070,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Sven Forgotten Knight",
+        "preview": "Sven Forgotten Knight.webp",
+        "file": "Sven Forgotten Knight.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
