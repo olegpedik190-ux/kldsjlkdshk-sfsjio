@@ -26672,6 +26672,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Tusk Frost Coliseum Gladiator",
+        "preview": "Tusk Frost Coliseum Gladiator.webp",
+        "file": "Tusk Frost Coliseum Gladiator.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
