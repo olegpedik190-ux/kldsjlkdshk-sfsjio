@@ -23690,6 +23690,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Oracle Prophetic Scribe",
+        "preview": "Oracle Prophetic Scribe.webp",
+        "file": "Oracle Prophetic Scribe.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
