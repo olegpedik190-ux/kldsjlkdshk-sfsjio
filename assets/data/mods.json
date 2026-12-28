@@ -27948,6 +27948,20 @@
         "meta": {
           "date": 1797880241
         }
+      },
+      {
+        "name": "Void Spirit Ghoul",
+        "preview": "Void Spirit Ghoul.webp",
+        "file": "Void Spirit Ghoul.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Ametist1337"
+          }
+        ],
+        "meta": {
+          "date": 1797880241
+        }
       }
     ],
     "shaders": [
