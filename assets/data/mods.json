@@ -24432,6 +24432,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Puck Keentech Faerie",
+        "preview": "Puck Keentech Faerie.webp",
+        "file": "Puck Keentech Faerie.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
