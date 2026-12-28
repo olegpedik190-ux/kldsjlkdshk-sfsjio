@@ -23312,6 +23312,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Night Stalker Guardian of the Classical Age",
+        "preview": "Night Stalker Guardian of the Classical Age.webp",
+        "file": "Night Stalker Guardian of the Classical Age.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
