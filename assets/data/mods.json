@@ -25958,6 +25958,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Storm Spirit Handsome Devil",
+        "preview": "Storm Spirit Handsome Devil.webp",
+        "file": "Storm Spirit Handsome Devil.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
