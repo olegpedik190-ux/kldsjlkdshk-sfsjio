@@ -46268,6 +46268,24 @@
         "meta": {
           "date": 1797498245
         }
+      },
+      {
+        "name": "Mars Gladiator",
+        "preview": "Mars Gladiator.webp",
+        "file": "Mars Gladiator.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Липтон 7319"
+          },
+          {
+            "type": "preview",
+            "url": "https://youtu.be/igCL_nBxfcY"
+          }
+        ],
+        "meta": {
+          "date": 1797498245
+        }
       }
     ],
     "sounds": [
