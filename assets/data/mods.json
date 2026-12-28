@@ -39670,6 +39670,23 @@
         "meta": {
           "date": 1796580237
         }
+      },
+      {
+        "name": "Mamulechka",
+        "preview": "Mamulechka.webp",
+        "file": "Mamulechka.zip",
+        "tags": {
+          "image": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "mtrv"
+          }
+        ],
+        "meta": {
+          "date": 1796676396
+        }
       }
     ],
     "tools": [
