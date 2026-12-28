@@ -26658,6 +26658,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Tusk Artifact hunter",
+        "preview": "Tusk Artifact hunter.webp",
+        "file": "Tusk Artifact hunter.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
