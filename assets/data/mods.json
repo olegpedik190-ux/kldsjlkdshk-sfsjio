@@ -23102,6 +23102,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Naga Siren Black Pearl",
+        "preview": "Naga Siren Black Pearl.webp",
+        "file": "Naga Siren Black Pearl.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
