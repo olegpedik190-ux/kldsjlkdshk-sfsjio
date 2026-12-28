@@ -27064,6 +27064,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Visage Admiral Bones",
+        "preview": "Visage Admiral Bones.webp",
+        "file": "Visage Admiral Bones.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
