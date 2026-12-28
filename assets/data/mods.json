@@ -23648,6 +23648,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Oracle Grand Hierophant",
+        "preview": "Oracle Grand Hierophant.webp",
+        "file": "Oracle Grand Hierophant.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
