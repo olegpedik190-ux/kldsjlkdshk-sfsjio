@@ -24320,6 +24320,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Phoenix Starry Sky",
+        "preview": "Phoenix Starry Sky.webp",
+        "file": "Phoenix Starry Sky.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
