@@ -25748,6 +25748,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Sniper Drilltrigger Protocol",
+        "preview": "Sniper Drilltrigger Protocol.webp",
+        "file": "Sniper Drilltrigger Protocol.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
