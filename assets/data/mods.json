@@ -25678,6 +25678,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Snapfire SnapfirePurple Flash",
+        "preview": "Snapfire SnapfirePurple Flash.webp",
+        "file": "Snapfire SnapfirePurple Flash.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
