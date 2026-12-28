@@ -26924,6 +26924,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Ursa Savage Beast",
+        "preview": "Ursa Savage Beast.webp",
+        "file": "Ursa Savage Beast.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
