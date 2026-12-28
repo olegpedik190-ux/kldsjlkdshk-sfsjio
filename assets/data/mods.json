@@ -39636,6 +39636,23 @@
         "meta": {
           "date": 1796580237
         }
+      },
+      {
+        "name": "Tokyo Ghoul",
+        "preview": "Tokyo Ghoul.webp",
+        "file": "Tokyo Ghoul.zip",
+        "tags": {
+          "video": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "NoName"
+          }
+        ],
+        "meta": {
+          "date": 1796580237
+        }
       }
     ],
     "tools": [
