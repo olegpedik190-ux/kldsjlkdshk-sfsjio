@@ -28082,6 +28082,20 @@
         "meta": {
           "date": 1798008939
         }
+      },
+      {
+        "name": "Phantom Lancer Chef",
+        "preview": "Phantom Lancer Chef.webp",
+        "file": "Phantom Lancer Chef.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1798059540
+        }
       }
     ],
     "shaders": [
