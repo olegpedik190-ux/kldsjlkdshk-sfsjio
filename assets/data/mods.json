@@ -25790,6 +25790,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Sniper Lone Wanderer",
+        "preview": "Sniper Lone Wanderer.webp",
+        "file": "Sniper Lone Wanderer.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
