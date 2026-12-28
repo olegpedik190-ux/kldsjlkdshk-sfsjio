@@ -26434,6 +26434,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Tidehunter The Black Manta",
+        "preview": "Tidehunter The Black Manta.webp",
+        "file": "Tidehunter The Black Manta.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
