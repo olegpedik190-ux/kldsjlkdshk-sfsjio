@@ -26994,6 +26994,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Viper Dark Hunter",
+        "preview": "Viper Dark Hunter.webp",
+        "file": "Viper Dark Hunter.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
