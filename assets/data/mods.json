@@ -26238,6 +26238,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Techies Farming",
+        "preview": "Techies Farming.webp",
+        "file": "Techies Farming.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
