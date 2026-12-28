@@ -23452,6 +23452,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Ogre Magi Pagliacci & Bagliacci",
+        "preview": "Ogre Magi Pagliacci Bagliacci.webp",
+        "file": "Ogre Magi Pagliacci Bagliacci.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
