@@ -28179,6 +28179,24 @@
         "meta": {
           "date": 1798170988
         }
+      },
+      {
+        "name": "Brewmaster The Four Ronin",
+        "preview": "Brewmaster The Four Ronin.webp",
+        "file": "Brewmaster The Four Ronin.zip",
+        "tags": {
+          "effects": true,
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "bayonetov"
+          }
+        ],
+        "meta": {
+          "date": 1798170988
+        }
       }
     ],
     "shaders": [
