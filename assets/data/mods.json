@@ -26882,6 +26882,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Undying The Cursed Legionnaire",
+        "preview": "Undying The Cursed Legionnaire.webp",
+        "file": "Undying The Cursed Legionnaire.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
