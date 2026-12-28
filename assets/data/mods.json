@@ -47364,6 +47364,20 @@
         "meta": {
           "date": 1796300795
         }
+      },
+      {
+        "name": "Misolo Manta",
+        "preview": "Misolo Manta.webp",
+        "file": "Misolo Manta.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "beedota"
+          }
+        ],
+        "meta": {
+          "date": 1796883408
+        }
       }
     ],
     "packs": [
