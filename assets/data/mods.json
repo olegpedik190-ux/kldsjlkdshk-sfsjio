@@ -27903,6 +27903,20 @@
         "meta": {
           "date": 1797880256
         }
+      },
+      {
+        "name": "Zeus Electro",
+        "preview": "Zeus Electro.webp",
+        "file": "Zeus Electro.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "deathrun"
+          }
+        ],
+        "meta": {
+          "date": 1797842850
+        }
       }
     ],
     "shaders": [
