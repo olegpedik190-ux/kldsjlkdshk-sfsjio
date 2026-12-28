@@ -40388,6 +40388,27 @@
         "meta": {
           "date": 1797318391
         }
+      },
+      {
+        "name": "Katana",
+        "preview": "Katana.webp",
+        "file": "Katana.zip",
+        "tags": {
+          "video": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "gothprince"
+          },
+          {
+            "type": "source",
+            "url": "https://t.me/umbriferous01"
+          }
+        ],
+        "meta": {
+          "date": 1797318391
+        }
       }
     ],
     "tools": [
