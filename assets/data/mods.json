@@ -23914,6 +23914,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Pangolier Pango Count Dracula",
+        "preview": "Pangolier Pango Count Dracula.webp",
+        "file": "Pangolier Pango Count Dracula.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
