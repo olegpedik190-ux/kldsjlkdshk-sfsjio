@@ -26420,6 +26420,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Tidehunter Swordfish Shinobi",
+        "preview": "Tidehunter Swordfish Shinobi.webp",
+        "file": "Tidehunter Swordfish Shinobi.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
