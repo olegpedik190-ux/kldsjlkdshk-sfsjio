@@ -26812,6 +26812,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Undying Direstones Corruption",
+        "preview": "Undying Direstones Corruption.webp",
+        "file": "Undying Direstones Corruption.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
