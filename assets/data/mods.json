@@ -40506,6 +40506,23 @@
         "meta": {
           "date": 1797403831
         }
+      },
+      {
+        "name": "The Coffin",
+        "preview": "The Coffin.webp",
+        "file": "The Coffin.zip",
+        "tags": {
+          "image": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "blank"
+          }
+        ],
+        "meta": {
+          "date": 1797403831
+        }
       }
     ],
     "tools": [
