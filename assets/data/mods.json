@@ -23060,6 +23060,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Muerta Avenger",
+        "preview": "Muerta Avenger.webp",
+        "file": "Muerta Avenger.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
