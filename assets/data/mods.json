@@ -47424,6 +47424,24 @@
         "meta": {
           "date": 1797403831
         }
+      },
+      {
+        "name": "Wc3 Dota 1 Voice Classic Esp",
+        "preview": "Wc3 Dota 1 Voice Classic Esp.webp",
+        "file": "Wc3 Dota 1 Voice Classic Esp.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          },
+          {
+            "type": "modded",
+            "url": "Linze"
+          }
+        ],
+        "meta": {
+          "date": 1797762246
+        }
       }
     ],
     "packs": [
