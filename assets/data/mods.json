@@ -23508,6 +23508,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Omniknight Omni The Forge Master",
+        "preview": "Omniknight Omni The Forge Master.webp",
+        "file": "Omniknight Omni The Forge Master.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
