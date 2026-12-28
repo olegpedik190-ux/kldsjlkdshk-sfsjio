@@ -26448,6 +26448,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Timbersaw Awake lion",
+        "preview": "Timbersaw Awake lion.webp",
+        "file": "Timbersaw Awake lion.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
