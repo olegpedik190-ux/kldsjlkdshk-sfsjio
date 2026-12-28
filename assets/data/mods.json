@@ -25804,6 +25804,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Sniper Marksman of the Lost City",
+        "preview": "Sniper Marksman of the Lost City.webp",
+        "file": "Sniper Marksman of the Lost City.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
