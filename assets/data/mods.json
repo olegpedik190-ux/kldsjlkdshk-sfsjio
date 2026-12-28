@@ -25118,6 +25118,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Ringmaster Circus Warden",
+        "preview": "Ringmaster Circus Warden.webp",
+        "file": "Ringmaster Circus Warden.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
