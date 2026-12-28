@@ -23466,6 +23466,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Ogre Magi Scientist",
+        "preview": "Ogre Magi Scientist.webp",
+        "file": "Ogre Magi Scientist.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
