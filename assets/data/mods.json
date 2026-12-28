@@ -24740,6 +24740,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Pudge Toy Plush Joker",
+        "preview": "Pudge Toy Plush Joker.webp",
+        "file": "Pudge Toy Plush Joker.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
