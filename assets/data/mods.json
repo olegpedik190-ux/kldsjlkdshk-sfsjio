@@ -23480,6 +23480,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Omniknight Holy Spirit",
+        "preview": "Omniknight Holy Spirit.webp",
+        "file": "Omniknight Holy Spirit.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
