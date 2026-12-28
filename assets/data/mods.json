@@ -26784,6 +26784,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Underlord Rift Champion",
+        "preview": "Underlord Rift Champion.webp",
+        "file": "Underlord Rift Champion.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
