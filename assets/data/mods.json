@@ -23732,6 +23732,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Oracle Ruins of Prophecy",
+        "preview": "Oracle Ruins of Prophecy.webp",
+        "file": "Oracle Ruins of Prophecy.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
