@@ -23130,6 +23130,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Naga Siren Landwalkers Lament",
+        "preview": "Naga Siren Landwalkers Lament.webp",
+        "file": "Naga Siren Landwalkers Lament.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
