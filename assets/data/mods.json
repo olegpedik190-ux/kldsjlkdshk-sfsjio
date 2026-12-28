@@ -27148,6 +27148,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Void Spirit Mysterious Stranger",
+        "preview": "Void Spirit Mysterious Stranger.webp",
+        "file": "Void Spirit Mysterious Stranger.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
