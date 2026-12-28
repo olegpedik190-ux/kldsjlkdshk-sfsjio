@@ -27456,6 +27456,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Zeus Emperor of the Clergy",
+        "preview": "Zeus Emperor of the Clergy.webp",
+        "file": "Zeus Emperor of the Clergy.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
