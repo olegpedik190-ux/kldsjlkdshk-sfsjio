@@ -34466,6 +34466,24 @@
         "meta": {
           "date": 1798227198
         }
+      },
+      {
+        "name": "Original Quake",
+        "preview": "Original Quake.webp",
+        "file": "Original Quake.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "razvyx15"
+          },
+          {
+            "type": "modded",
+            "url": "ttk-razvy_ttv"
+          }
+        ],
+        "meta": {
+          "date": 1798304163
+        }
       }
     ],
     "announcers": [
