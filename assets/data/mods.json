@@ -27589,6 +27589,24 @@
         "meta": {
           "date": 1796762486
         }
+      },
+      {
+        "name": "Arc Warden Blue Emperor",
+        "preview": "Arc Warden Blue Emperor.webp",
+        "file": "Arc Warden Blue Emperor.zip",
+        "tags": {
+          "icons": true,
+          "effects": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "Kaiser"
+          }
+        ],
+        "meta": {
+          "date": 1796912640
+        }
       }
     ],
     "shaders": [
