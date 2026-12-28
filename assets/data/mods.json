@@ -24880,6 +24880,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Queen of Pain Jorogumo",
+        "preview": "Queen of Pain Jorogumo.webp",
+        "file": "Queen of Pain Jorogumo.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
