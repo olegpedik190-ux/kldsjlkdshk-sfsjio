@@ -26378,6 +26378,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Tidehunter Commander of Giant Crab",
+        "preview": "Tidehunter Commander of Giant Crab.webp",
+        "file": "Tidehunter Commander of Giant Crab.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
