@@ -23928,6 +23928,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Phantom Assassin Devil",
+        "preview": "Phantom Assassin Devil.webp",
+        "file": "Phantom Assassin Devil.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
