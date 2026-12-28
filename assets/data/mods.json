@@ -23578,6 +23578,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Oracle Auspicious Seadweller",
+        "preview": "Oracle Auspicious Seadweller.webp",
+        "file": "Oracle Auspicious Seadweller.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
