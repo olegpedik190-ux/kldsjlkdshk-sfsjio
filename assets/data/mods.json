@@ -26756,6 +26756,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Underlord Champion of the Abyssal Pit",
+        "preview": "Underlord Champion of the Abyssal Pit.webp",
+        "file": "Underlord Champion of the Abyssal Pit.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
