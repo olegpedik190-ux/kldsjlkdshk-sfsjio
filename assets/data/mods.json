@@ -27162,6 +27162,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Void Spirit Will of the Shogun",
+        "preview": "Void Spirit Will of the Shogun.webp",
+        "file": "Void Spirit Will of the Shogun.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
