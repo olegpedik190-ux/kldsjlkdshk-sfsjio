@@ -25412,6 +25412,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Shadow Shaman Krampus",
+        "preview": "Shadow Shaman Krampus.webp",
+        "file": "Shadow Shaman Krampus.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
