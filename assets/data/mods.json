@@ -27218,6 +27218,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Windranger Song of the Elk",
+        "preview": "Windranger Song of the Elk.webp",
+        "file": "Windranger Song of the Elk.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
