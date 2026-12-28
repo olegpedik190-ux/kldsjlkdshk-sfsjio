@@ -27498,6 +27498,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Zeus Stormweavers Talons",
+        "preview": "Zeus Stormweavers Talons.webp",
+        "file": "Zeus Stormweavers Talons.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
