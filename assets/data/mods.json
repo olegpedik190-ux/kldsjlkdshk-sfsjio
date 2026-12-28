@@ -26980,6 +26980,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Venomancer Veno Necrotic Caretaker",
+        "preview": "Venomancer Veno Necrotic Caretaker.webp",
+        "file": "Venomancer Veno Necrotic Caretaker.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
