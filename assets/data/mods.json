@@ -40027,6 +40027,23 @@
         "meta": {
           "date": 1797004033
         }
+      },
+      {
+        "name": "Drow Ranger",
+        "preview": "Drow Ranger.webp",
+        "file": "Drow Ranger.zip",
+        "tags": {
+          "video": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "gothprince"
+          }
+        ],
+        "meta": {
+          "date": 1797011050
+        }
       }
     ],
     "tools": [
