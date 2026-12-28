@@ -28096,6 +28096,20 @@
         "meta": {
           "date": 1798059540
         }
+      },
+      {
+        "name": "Ursa Nevesta",
+        "preview": "Ursa Nevesta.webp",
+        "file": "Ursa Nevesta.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1798059540
+        }
       }
     ],
     "shaders": [
