@@ -26098,6 +26098,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Sven Oculus Titan",
+        "preview": "Sven Oculus Titan.webp",
+        "file": "Sven Oculus Titan.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
