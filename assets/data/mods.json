@@ -23536,6 +23536,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Omniknight Pale Monarch of Eternity",
+        "preview": "Omniknight Pale Monarch of Eternity.webp",
+        "file": "Omniknight Pale Monarch of Eternity.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
