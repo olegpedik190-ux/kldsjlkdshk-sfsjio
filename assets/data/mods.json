@@ -40919,6 +40919,23 @@
         "meta": {
           "date": 1797762246
         }
+      },
+      {
+        "name": "Cs2 Nuke Snowy Night",
+        "preview": "Cs2 Nuke Snowy Night.webp",
+        "file": "Cs2 Nuke Snowy Night.zip",
+        "tags": {
+          "video": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "bledina"
+          }
+        ],
+        "meta": {
+          "date": 1797762246
+        }
       }
     ],
     "tools": [
