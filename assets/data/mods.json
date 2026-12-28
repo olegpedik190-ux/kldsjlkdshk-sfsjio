@@ -35879,6 +35879,20 @@
         "meta": {
           "date": 1796429301
         }
+      },
+      {
+        "name": "Winter Minimap",
+        "preview": "Winter Minimap.webp",
+        "file": "Winter Minimap.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "YZT"
+          }
+        ],
+        "meta": {
+          "date": 1797318391
+        }
       }
     ],
     "huds": [
