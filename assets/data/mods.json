@@ -27777,6 +27777,24 @@
         "meta": {
           "date": 1797257197
         }
+      },
+      {
+        "name": "Bex Bogg Sirius Re:Zero",
+        "preview": "Bex Bogg Sirius Re Zero.webp",
+        "file": "Bex Bogg Sirius Re Zero.zip",
+        "tags": {
+          "effects": true,
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "NahuiToSay"
+          }
+        ],
+        "meta": {
+          "date": 1797404667
+        }
       }
     ],
     "shaders": [
