@@ -26840,6 +26840,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Undying Love",
+        "preview": "Undying Love.webp",
+        "file": "Undying Love.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
