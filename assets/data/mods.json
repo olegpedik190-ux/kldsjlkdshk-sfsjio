@@ -23298,6 +23298,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Night Stalker Garment of the Shivering Souls",
+        "preview": "Night Stalker Garment of the Shivering Souls.webp",
+        "file": "Night Stalker Garment of the Shivering Souls.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
