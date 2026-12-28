@@ -24600,6 +24600,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Pudge Onemind Archon",
+        "preview": "Pudge Onemind Archon.webp",
+        "file": "Pudge Onemind Archon.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
