@@ -27993,6 +27993,24 @@
         "meta": {
           "date": 1797944432
         }
+      },
+      {
+        "name": "Bex Bogg Chell N Wheatley",
+        "preview": "Bex Bogg Chell N Wheatley.webp",
+        "file": "Bex Bogg Chell N Wheatley.zip",
+        "tags": {
+          "effects": true,
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "Fr0dech"
+          }
+        ],
+        "meta": {
+          "date": 1797944432
+        }
       }
     ],
     "shaders": [
