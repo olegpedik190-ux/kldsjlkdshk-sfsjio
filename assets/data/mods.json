@@ -23942,6 +23942,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Phantom Assassin Feral Phantasm",
+        "preview": "Phantom Assassin Feral Phantasm.webp",
+        "file": "Phantom Assassin Feral Phantasm.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
