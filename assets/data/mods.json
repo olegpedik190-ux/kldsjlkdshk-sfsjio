@@ -27106,6 +27106,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Visage Pit Guard",
+        "preview": "Visage Pit Guard.webp",
+        "file": "Visage Pit Guard.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
