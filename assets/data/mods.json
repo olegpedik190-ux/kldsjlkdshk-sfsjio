@@ -25972,6 +25972,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Storm Spirit Of Yokai",
+        "preview": "Storm Spirit Of Yokai.webp",
+        "file": "Storm Spirit Of Yokai.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
