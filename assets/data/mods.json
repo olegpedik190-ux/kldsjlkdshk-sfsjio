@@ -41551,6 +41551,23 @@
         "meta": {
           "date": 1798391238
         }
+      },
+      {
+        "name": "Shadow Knight",
+        "preview": "Shadow Knight.webp",
+        "file": "Shadow Knight.zip",
+        "tags": {
+          "video": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "Akiwx"
+          }
+        ],
+        "meta": {
+          "date": 1798391238
+        }
       }
     ],
     "tools": [
