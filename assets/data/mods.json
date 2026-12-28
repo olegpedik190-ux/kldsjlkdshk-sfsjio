@@ -24670,6 +24670,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Pudge Toy Captain Octopus",
+        "preview": "Pudge Toy Captain Octopus.webp",
+        "file": "Pudge Toy Captain Octopus.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
