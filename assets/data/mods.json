@@ -28211,6 +28211,24 @@
         "meta": {
           "date": 1798227198
         }
+      },
+      {
+        "name": "Hoodwink Xranitel Lesa",
+        "preview": "Hoodwink Xranitel Lesa.webp",
+        "file": "Hoodwink Xranitel Lesa.zip",
+        "tags": {
+          "effects": true,
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "Akvyla"
+          }
+        ],
+        "meta": {
+          "date": 1798227198
+        }
       }
     ],
     "shaders": [
