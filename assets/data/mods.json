@@ -23746,6 +23746,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Oracle Stargazer Final Prophecy",
+        "preview": "Oracle Stargazer Final Prophecy.webp",
+        "file": "Oracle Stargazer Final Prophecy.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
