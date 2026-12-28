@@ -23340,6 +23340,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Ogre Magi Champion Aggron",
+        "preview": "Ogre Magi Champion Aggron.webp",
+        "file": "Ogre Magi Champion Aggron.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
