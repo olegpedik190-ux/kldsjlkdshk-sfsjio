@@ -24922,6 +24922,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Queen of Pain Scourge of Dungeon",
+        "preview": "Queen of Pain Scourge of Dungeon.webp",
+        "file": "Queen of Pain Scourge of Dungeon.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
