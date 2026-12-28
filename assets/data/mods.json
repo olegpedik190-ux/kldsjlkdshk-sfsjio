@@ -27484,6 +27484,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Zeus Perun Thunderer",
+        "preview": "Zeus Perun Thunderer.webp",
+        "file": "Zeus Perun Thunderer.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
