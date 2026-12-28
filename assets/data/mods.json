@@ -23634,6 +23634,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Oracle Fate Fiddler",
+        "preview": "Oracle Fate Fiddler.webp",
+        "file": "Oracle Fate Fiddler.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
