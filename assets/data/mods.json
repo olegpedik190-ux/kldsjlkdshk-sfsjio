@@ -26826,6 +26826,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Undying Incurable Pestilence",
+        "preview": "Undying Incurable Pestilence.webp",
+        "file": "Undying Incurable Pestilence.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
