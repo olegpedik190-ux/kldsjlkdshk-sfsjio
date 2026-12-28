@@ -27962,6 +27962,20 @@
         "meta": {
           "date": 1797880241
         }
+      },
+      {
+        "name": "Invoker Adidas Red",
+        "preview": "Invoker Adidas Red.webp",
+        "file": "Invoker Adidas Red.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "XIIIpsiblade"
+          }
+        ],
+        "meta": {
+          "date": 1797880594
+        }
       }
     ],
     "shaders": [
