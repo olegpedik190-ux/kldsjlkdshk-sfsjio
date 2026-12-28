@@ -26252,6 +26252,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Techies Mad Science",
+        "preview": "Techies Mad Science.webp",
+        "file": "Techies Mad Science.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
