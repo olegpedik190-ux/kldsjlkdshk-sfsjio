@@ -25468,6 +25468,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Skywrath Mage Heaven guard",
+        "preview": "Skywrath Mage Heaven guard.webp",
+        "file": "Skywrath Mage Heaven guard.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
