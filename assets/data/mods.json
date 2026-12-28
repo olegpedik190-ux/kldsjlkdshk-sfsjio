@@ -26952,6 +26952,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Vengeful Spirit Garpy Queen",
+        "preview": "Vengeful Spirit Garpy Queen.webp",
+        "file": "Vengeful Spirit Garpy Queen.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
