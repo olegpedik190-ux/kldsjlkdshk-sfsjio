@@ -27831,6 +27831,24 @@
         "meta": {
           "date": 1797498245
         }
+      },
+      {
+        "name": "Hoodwink Zxc",
+        "preview": "Hoodwink Zxc.webp",
+        "file": "Hoodwink Zxc.zip",
+        "tags": {
+          "icons": true,
+          "effects": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "lunarwasdeleted"
+          }
+        ],
+        "meta": {
+          "date": 1797674044
+        }
       }
     ],
     "shaders": [
