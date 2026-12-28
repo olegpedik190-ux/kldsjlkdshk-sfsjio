@@ -40010,6 +40010,23 @@
         "meta": {
           "date": 1797004033
         }
+      },
+      {
+        "name": "Akame Ga Kill",
+        "preview": "Akame Ga Kill.webp",
+        "file": "Akame Ga Kill.zip",
+        "tags": {
+          "video": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "dispxrsion"
+          }
+        ],
+        "meta": {
+          "date": 1797004033
+        }
       }
     ],
     "tools": [
