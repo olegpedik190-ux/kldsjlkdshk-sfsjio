@@ -30415,6 +30415,24 @@
               "meta": {
                 "date": 1796300795
               }
+            },
+            {
+              "name": "Abaddon Dark Souls Like",
+              "preview": "Abaddon Dark Souls Like.webp",
+              "file": "Abaddon Dark Souls Like.zip",
+              "tags": {
+                "weapon": true,
+                "effects": true
+              },
+              "links": [
+                {
+                  "type": "author",
+                  "url": "Fraud"
+                }
+              ],
+              "meta": {
+                "date": 1798304163
+              }
             }
           ]
         },
