@@ -27330,6 +27330,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Witch Doctor Poison Insect Curse",
+        "preview": "Witch Doctor Poison Insect Curse.webp",
+        "file": "Witch Doctor Poison Insect Curse.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
