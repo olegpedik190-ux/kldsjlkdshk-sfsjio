@@ -26294,6 +26294,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Templar Assassin Sacred Dancer",
+        "preview": "Templar Assassin Sacred Dancer.webp",
+        "file": "Templar Assassin Sacred Dancer.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
