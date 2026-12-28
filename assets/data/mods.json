@@ -24502,6 +24502,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Puck Serpent Dragon",
+        "preview": "Puck Serpent Dragon.webp",
+        "file": "Puck Serpent Dragon.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
