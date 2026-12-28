@@ -27246,6 +27246,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Windranger WR Winter Ranger",
+        "preview": "Windranger WR Winter Ranger.webp",
+        "file": "Windranger WR Winter Ranger.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
