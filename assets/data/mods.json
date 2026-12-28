@@ -25692,6 +25692,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Snapfire The Capitan",
+        "preview": "Snapfire The Capitan.webp",
+        "file": "Snapfire The Capitan.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
