@@ -23676,6 +23676,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Oracle Priest of the blind gods",
+        "preview": "Oracle Priest of the blind gods.webp",
+        "file": "Oracle Priest of the blind gods.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
