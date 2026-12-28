@@ -24110,6 +24110,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Phantom Assassin Persona Panther shadow",
+        "preview": "Phantom Assassin Persona Panther shadow.webp",
+        "file": "Phantom Assassin Persona Panther shadow.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
