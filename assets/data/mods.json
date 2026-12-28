@@ -25300,6 +25300,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Shadow Demon Call of the Second Dominion",
+        "preview": "Shadow Demon Call of the Second Dominion.webp",
+        "file": "Shadow Demon Call of the Second Dominion.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
