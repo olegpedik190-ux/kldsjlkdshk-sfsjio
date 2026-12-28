@@ -27036,6 +27036,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Viper Perfect Serpent",
+        "preview": "Viper Perfect Serpent.webp",
+        "file": "Viper Perfect Serpent.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
