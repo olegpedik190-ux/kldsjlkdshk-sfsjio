@@ -25230,6 +25230,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Rubick Legacy of the old Empire",
+        "preview": "Rubick Legacy of the old Empire.webp",
+        "file": "Rubick Legacy of the old Empire.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
