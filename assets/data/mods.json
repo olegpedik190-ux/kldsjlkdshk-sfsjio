@@ -27204,6 +27204,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Windranger Night Owl",
+        "preview": "Windranger Night Owl.webp",
+        "file": "Windranger Night Owl.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
