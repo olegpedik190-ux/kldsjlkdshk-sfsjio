@@ -25510,6 +25510,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Slardar Guardian of Sunken Cities",
+        "preview": "Slardar Guardian of Sunken Cities.webp",
+        "file": "Slardar Guardian of Sunken Cities.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
