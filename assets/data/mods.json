@@ -24334,6 +24334,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Primal Beast Ebonwraith",
+        "preview": "Primal Beast Ebonwraith.webp",
+        "file": "Primal Beast Ebonwraith.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
