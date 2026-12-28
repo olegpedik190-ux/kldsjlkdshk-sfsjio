@@ -27078,6 +27078,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Visage Harvest Hound",
+        "preview": "Visage Harvest Hound.webp",
+        "file": "Visage Harvest Hound.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
