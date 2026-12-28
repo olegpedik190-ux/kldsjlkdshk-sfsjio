@@ -27288,6 +27288,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Witch Doctor Father of Spirits",
+        "preview": "Witch Doctor Father of Spirits.webp",
+        "file": "Witch Doctor Father of Spirits.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
