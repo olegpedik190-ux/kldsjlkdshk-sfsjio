@@ -27849,6 +27849,24 @@
         "meta": {
           "date": 1797674044
         }
+      },
+      {
+        "name": "Cosmic Tinker And Immortal",
+        "preview": "Cosmic Tinker And Immortal.webp",
+        "file": "Cosmic Tinker And Immortal.zip",
+        "links": [
+          {
+            "type": "modded",
+            "url": "maksonbrainrot777"
+          },
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1797674044
+        }
       }
     ],
     "shaders": [
