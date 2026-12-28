@@ -36628,6 +36628,28 @@
         "meta": {
           "date": 1797318391
         }
+      },
+      {
+        "name": "Monster Energy Hud",
+        "preview": "Monster Energy Hud.webp",
+        "file": "Monster Energy Hud.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "monsterenergyceo."
+          },
+          {
+            "type": "preview",
+            "url": "https://youtu.be/wX4PKnpf-is"
+          },
+          {
+            "type": "source",
+            "url": "https://vpkgod.github.io/dota-hud-studio/"
+          }
+        ],
+        "meta": {
+          "date": 1797880241
+        }
       }
     ],
     "high-five": [
