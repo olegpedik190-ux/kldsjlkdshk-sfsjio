@@ -27260,6 +27260,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Witch Doctor Avian Overseer",
+        "preview": "Witch Doctor Avian Overseer.webp",
+        "file": "Witch Doctor Avian Overseer.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
