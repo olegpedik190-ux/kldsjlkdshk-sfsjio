@@ -27176,6 +27176,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Weaver Sporeborn Stalker",
+        "preview": "Weaver Sporeborn Stalker.webp",
+        "file": "Weaver Sporeborn Stalker.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
