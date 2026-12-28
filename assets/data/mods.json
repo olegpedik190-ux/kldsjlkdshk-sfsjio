@@ -24404,6 +24404,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Puck DINOPUCK",
+        "preview": "Puck DINOPUCK.webp",
+        "file": "Puck DINOPUCK.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
