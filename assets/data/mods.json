@@ -25902,6 +25902,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Spirit Breaker Frost Beast",
+        "preview": "Spirit Breaker Frost Beast.webp",
+        "file": "Spirit Breaker Frost Beast.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
