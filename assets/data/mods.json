@@ -24614,6 +24614,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Pudge Pharaoh Mummy",
+        "preview": "Pudge Pharaoh Mummy.webp",
+        "file": "Pudge Pharaoh Mummy.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
