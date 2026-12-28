@@ -27512,6 +27512,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Zeus Thunder warhawk",
+        "preview": "Zeus Thunder warhawk.webp",
+        "file": "Zeus Thunder warhawk.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
