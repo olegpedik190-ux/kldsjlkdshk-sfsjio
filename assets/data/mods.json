@@ -26686,6 +26686,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Tusk Northern Elite Chef",
+        "preview": "Tusk Northern Elite Chef.webp",
+        "file": "Tusk Northern Elite Chef.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
