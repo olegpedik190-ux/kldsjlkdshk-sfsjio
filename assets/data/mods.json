@@ -26182,6 +26182,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Sven The Rebel Knight",
+        "preview": "Sven The Rebel Knight.webp",
+        "file": "Sven The Rebel Knight.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
