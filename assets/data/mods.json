@@ -26476,6 +26476,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Timbersaw Ironwood Giant",
+        "preview": "Timbersaw Ironwood Giant.webp",
+        "file": "Timbersaw Ironwood Giant.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
