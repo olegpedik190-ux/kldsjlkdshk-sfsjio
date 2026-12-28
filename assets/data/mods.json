@@ -28011,6 +28011,24 @@
         "meta": {
           "date": 1797944432
         }
+      },
+      {
+        "name": "Marci Mask",
+        "preview": "Marci Mask.webp",
+        "file": "Marci Mask.zip",
+        "tags": {
+          "effects": true,
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "deathrun"
+          }
+        ],
+        "meta": {
+          "date": 1797948878
+        }
       }
     ],
     "shaders": [
