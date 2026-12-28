@@ -42082,6 +42082,20 @@
           "date": 1793701131,
           "commit-sha": "87fa86229c72449fc86d9a62fc85d137f30abee0"
         }
+      },
+      {
+        "name": "Winter Medals",
+        "preview": "Winter Medals.webp",
+        "file": "Winter Medals.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "hrdq"
+          }
+        ],
+        "meta": {
+          "date": 1796585074
+        }
       }
     ],
     "item-icons": [
