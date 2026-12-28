@@ -25874,6 +25874,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Spectre Spec Symtiotic Oddity",
+        "preview": "Spectre Spec Symtiotic Oddity.webp",
+        "file": "Spectre Spec Symtiotic Oddity.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
