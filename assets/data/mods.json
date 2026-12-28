@@ -25342,6 +25342,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Shadow Fiend Evil Souls",
+        "preview": "Shadow Fiend Evil Souls.webp",
+        "file": "Shadow Fiend Evil Souls.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
