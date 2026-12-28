@@ -25860,6 +25860,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Spectre Spec Soul Lilith",
+        "preview": "Spectre Spec Soul Lilith.webp",
+        "file": "Spectre Spec Soul Lilith.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
