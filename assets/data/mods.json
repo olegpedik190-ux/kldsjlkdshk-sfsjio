@@ -26154,6 +26154,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Sven Soul Reaper",
+        "preview": "Sven Soul Reaper.webp",
+        "file": "Sven Soul Reaper.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
