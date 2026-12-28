@@ -25566,6 +25566,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Slark Swamp Hunter",
+        "preview": "Slark Swamp Hunter.webp",
+        "file": "Slark Swamp Hunter.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
