@@ -23284,6 +23284,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Night Stalker Furious Blood",
+        "preview": "Night Stalker Furious Blood.webp",
+        "file": "Night Stalker Furious Blood.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
