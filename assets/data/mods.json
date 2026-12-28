@@ -27302,6 +27302,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Witch Doctor Monke",
+        "preview": "Witch Doctor Monke.webp",
+        "file": "Witch Doctor Monke.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
