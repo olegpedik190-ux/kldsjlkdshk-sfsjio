@@ -24474,6 +24474,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Puck Royal Faerie",
+        "preview": "Puck Royal Faerie.webp",
+        "file": "Puck Royal Faerie.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
