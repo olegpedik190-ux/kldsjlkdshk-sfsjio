@@ -25888,6 +25888,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Spectre Twilight Moth",
+        "preview": "Spectre Twilight Moth.webp",
+        "file": "Spectre Twilight Moth.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
