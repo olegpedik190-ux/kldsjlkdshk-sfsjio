@@ -27976,6 +27976,23 @@
         "meta": {
           "date": 1797880594
         }
+      },
+      {
+        "name": "Shadow Fiend Harvest Red",
+        "preview": "Shadow Fiend Harvest Red.webp",
+        "file": "Shadow Fiend Harvest Red.zip",
+        "tags": {
+          "effects": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "XIIIpsiblade"
+          }
+        ],
+        "meta": {
+          "date": 1797944432
+        }
       }
     ],
     "shaders": [
