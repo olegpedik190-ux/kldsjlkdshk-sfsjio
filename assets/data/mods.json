@@ -24642,6 +24642,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Pudge Toy ButcherBot 3000",
+        "preview": "Pudge Toy ButcherBot 3000.webp",
+        "file": "Pudge Toy ButcherBot 3000.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
