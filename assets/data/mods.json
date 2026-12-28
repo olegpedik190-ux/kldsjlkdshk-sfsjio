@@ -35893,6 +35893,20 @@
         "meta": {
           "date": 1797318391
         }
+      },
+      {
+        "name": "Black Realistic Minimap",
+        "preview": "Black Realistic Minimap.webp",
+        "file": "Black Realistic Minimap.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "YZT"
+          }
+        ],
+        "meta": {
+          "date": 1797318391
+        }
       }
     ],
     "huds": [
