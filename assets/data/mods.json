@@ -26014,6 +26014,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Sven Abyssal Outcast",
+        "preview": "Sven Abyssal Outcast.webp",
+        "file": "Sven Abyssal Outcast.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
