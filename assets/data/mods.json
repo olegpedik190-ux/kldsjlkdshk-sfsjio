@@ -27344,6 +27344,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Wraith King Crimson Coronet",
+        "preview": "Wraith King Crimson Coronet.webp",
+        "file": "Wraith King Crimson Coronet.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
