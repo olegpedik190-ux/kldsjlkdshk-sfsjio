@@ -25664,6 +25664,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Snapfire Snailfire",
+        "preview": "Snapfire Snailfire.webp",
+        "file": "Snapfire Snailfire.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
