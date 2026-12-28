@@ -23970,6 +23970,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Phantom Assassin Ninja Katmui",
+        "preview": "Phantom Assassin Ninja Katmui.webp",
+        "file": "Phantom Assassin Ninja Katmui.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
