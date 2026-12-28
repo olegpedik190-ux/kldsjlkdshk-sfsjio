@@ -25244,6 +25244,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Rubick TEA MAGIC",
+        "preview": "Rubick TEA MAGIC.webp",
+        "file": "Rubick TEA MAGIC.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
