@@ -24866,6 +24866,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Queen of Pain Eastern",
+        "preview": "Queen of Pain Eastern.webp",
+        "file": "Queen of Pain Eastern.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
