@@ -27653,6 +27653,28 @@
         "meta": {
           "date": 1797040125
         }
+      },
+      {
+        "name": "Bex Bogg Witch Of The Decay",
+        "preview": "Bex Bogg Witch Of The Decay.webp",
+        "file": "Bex Bogg Witch Of The Decay.zip",
+        "tags": {
+          "effects": true,
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "001killjo"
+          },
+          {
+            "type": "author",
+            "url": "Flutter"
+          }
+        ],
+        "meta": {
+          "date": 1797226106
+        }
       }
     ],
     "shaders": [
