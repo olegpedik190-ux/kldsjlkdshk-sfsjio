@@ -26406,6 +26406,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Tidehunter Plundered Pugilist",
+        "preview": "Tidehunter Plundered Pugilist.webp",
+        "file": "Tidehunter Plundered Pugilist.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
