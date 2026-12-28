@@ -28161,6 +28161,24 @@
         "meta": {
           "date": 1798170988
         }
+      },
+      {
+        "name": "Kez Samurai Katana",
+        "preview": "Kez Samurai Katana.webp",
+        "file": "Kez Samurai Katana.zip",
+        "tags": {
+          "effects": true,
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "Akvyla"
+          }
+        ],
+        "meta": {
+          "date": 1798170988
+        }
       }
     ],
     "shaders": [
