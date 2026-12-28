@@ -46584,6 +46584,20 @@
         "meta": {
           "date": 1798304163
         }
+      },
+      {
+        "name": "Legion Commander Expedition",
+        "preview": "Legion Commander Expedition.webp",
+        "file": "Legion Commander Expedition.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Verso"
+          }
+        ],
+        "meta": {
+          "date": 1798304163
+        }
       }
     ],
     "sounds": [
