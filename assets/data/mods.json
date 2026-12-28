@@ -23382,6 +23382,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Ogre Magi Fiesta de Lucha",
+        "preview": "Ogre Magi Fiesta de Lucha.webp",
+        "file": "Ogre Magi Fiesta de Lucha.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
