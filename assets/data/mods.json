@@ -25524,6 +25524,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Slardar Rotfin Warlord",
+        "preview": "Slardar Rotfin Warlord.webp",
+        "file": "Slardar Rotfin Warlord.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
