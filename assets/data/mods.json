@@ -27526,6 +27526,24 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Arc Warden Miku A I R",
+        "preview": "Arc Warden Miku A I R.webp",
+        "file": "Arc Warden Miku A I R.zip",
+        "tags": {
+          "effects": true,
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "NahuiToSay"
+          }
+        ],
+        "meta": {
+          "date": 1796577929
+        }
       }
     ],
     "shaders": [
