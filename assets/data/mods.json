@@ -27316,6 +27316,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Witch Doctor Papa Vakko",
+        "preview": "Witch Doctor Papa Vakko.webp",
+        "file": "Witch Doctor Papa Vakko.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
