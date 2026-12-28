@@ -24586,6 +24586,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Pudge Merciless Reaper",
+        "preview": "Pudge Merciless Reaper.webp",
+        "file": "Pudge Merciless Reaper.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
