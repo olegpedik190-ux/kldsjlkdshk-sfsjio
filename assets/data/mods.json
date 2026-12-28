@@ -25482,6 +25482,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Skywrath Mage Patron saint",
+        "preview": "Skywrath Mage Patron saint.webp",
+        "file": "Skywrath Mage Patron saint.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
