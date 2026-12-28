@@ -24194,6 +24194,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Phantom Assassin Princess Shadow",
+        "preview": "Phantom Assassin Princess Shadow.webp",
+        "file": "Phantom Assassin Princess Shadow.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
