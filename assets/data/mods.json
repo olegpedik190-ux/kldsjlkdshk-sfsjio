@@ -25496,6 +25496,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Slardar Dragon Gate",
+        "preview": "Slardar Dragon Gate.webp",
+        "file": "Slardar Dragon Gate.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
