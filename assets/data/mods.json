@@ -23550,6 +23550,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Omniknight Phoenix Knight",
+        "preview": "Omniknight Phoenix Knight.webp",
+        "file": "Omniknight Phoenix Knight.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
