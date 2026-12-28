@@ -49265,6 +49265,20 @@
         "meta": {
           "date": 1797318391
         }
+      },
+      {
+        "name": "Animated Rain Portrait",
+        "preview": "Animated Rain Portrait.webp",
+        "file": "Animated Rain Portrait.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "emorose"
+          }
+        ],
+        "meta": {
+          "date": 1798304163
+        }
       }
     ],
     "neutral-creeps": [
