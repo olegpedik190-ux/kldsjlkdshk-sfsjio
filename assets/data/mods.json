@@ -40658,6 +40658,27 @@
         "meta": {
           "date": 1797674044
         }
+      },
+      {
+        "name": "Ghost Of Yotei",
+        "preview": "Ghost Of Yotei.webp",
+        "file": "Ghost Of Yotei.zip",
+        "tags": {
+          "video": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "gothprince"
+          },
+          {
+            "type": "source",
+            "url": "https://t.me/umbriferous01"
+          }
+        ],
+        "meta": {
+          "date": 1797674044
+        }
       }
     ],
     "tools": [
