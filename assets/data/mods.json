@@ -24516,6 +24516,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Puck Shimmering Silkworm",
+        "preview": "Puck Shimmering Silkworm.webp",
+        "file": "Puck Shimmering Silkworm.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
