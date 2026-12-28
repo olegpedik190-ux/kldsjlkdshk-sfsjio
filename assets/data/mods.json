@@ -25706,6 +25706,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Snapfire The Red Hex",
+        "preview": "Snapfire The Red Hex.webp",
+        "file": "Snapfire The Red Hex.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
