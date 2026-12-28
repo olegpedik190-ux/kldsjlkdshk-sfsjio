@@ -49251,6 +49251,20 @@
         "meta": {
           "date": 1797226106
         }
+      },
+      {
+        "name": "K-On Characters",
+        "preview": "K-On Characters.webp",
+        "file": "K-On Characters.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Azunyan"
+          }
+        ],
+        "meta": {
+          "date": 1797318391
+        }
       }
     ],
     "neutral-creeps": [
