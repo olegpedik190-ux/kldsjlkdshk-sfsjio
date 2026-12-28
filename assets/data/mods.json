@@ -25426,6 +25426,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Shadow Shaman Resurrection Curse",
+        "preview": "Shadow Shaman Resurrection Curse.webp",
+        "file": "Shadow Shaman Resurrection Curse.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
