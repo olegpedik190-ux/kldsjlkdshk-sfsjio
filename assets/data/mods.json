@@ -26168,6 +26168,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Sven Steam Knight",
+        "preview": "Sven Steam Knight.webp",
+        "file": "Sven Steam Knight.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
