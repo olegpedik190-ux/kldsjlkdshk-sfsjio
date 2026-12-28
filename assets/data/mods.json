@@ -25440,6 +25440,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Shadow Shaman Swamp",
+        "preview": "Shadow Shaman Swamp.webp",
+        "file": "Shadow Shaman Swamp.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
