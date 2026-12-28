@@ -25846,6 +25846,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Spectre Sentinels Shell",
+        "preview": "Spectre Sentinels Shell.webp",
+        "file": "Spectre Sentinels Shell.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
