@@ -28197,6 +28197,20 @@
         "meta": {
           "date": 1798170988
         }
+      },
+      {
+        "name": "Ogre Magi Fernando",
+        "preview": "Ogre Magi Fernando.webp",
+        "file": "Ogre Magi Fernando.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Mirik522"
+          }
+        ],
+        "meta": {
+          "date": 1798227198
+        }
       }
     ],
     "shaders": [
