@@ -26210,6 +26210,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Techies Boombunny party",
+        "preview": "Techies Boombunny party.webp",
+        "file": "Techies Boombunny party.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
