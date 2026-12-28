@@ -23704,6 +23704,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Oracle Ruins of Prophecy 2019",
+        "preview": "Oracle Ruins of Prophecy 2019.webp",
+        "file": "Oracle Ruins of Prophecy 2019.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
