@@ -23564,6 +23564,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Oracle Augury Prophet",
+        "preview": "Oracle Augury Prophet.webp",
+        "file": "Oracle Augury Prophet.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
