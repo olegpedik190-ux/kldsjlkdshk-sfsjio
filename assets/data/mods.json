@@ -27867,6 +27867,24 @@
         "meta": {
           "date": 1797674044
         }
+      },
+      {
+        "name": "Tanjiro Kez",
+        "preview": "Tanjiro Kez.webp",
+        "file": "Tanjiro Kez.zip",
+        "tags": {
+          "effects": true,
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "nobody"
+          }
+        ],
+        "meta": {
+          "date": 1797674044
+        }
       }
     ],
     "shaders": [
