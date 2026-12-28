@@ -40839,6 +40839,27 @@
         "meta": {
           "date": 1797674044
         }
+      },
+      {
+        "name": "Winter Forest V2",
+        "preview": "Winter Forest V2.webp",
+        "file": "Winter Forest V2.zip",
+        "tags": {
+          "video": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "gothprince"
+          },
+          {
+            "type": "source",
+            "url": "https://t.me/umbriferous01"
+          }
+        ],
+        "meta": {
+          "date": 1797674044
+        }
       }
     ],
     "tools": [
