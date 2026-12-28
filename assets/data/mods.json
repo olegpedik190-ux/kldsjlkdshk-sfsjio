@@ -25762,6 +25762,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Sniper Fireworks Master",
+        "preview": "Sniper Fireworks Master.webp",
+        "file": "Sniper Fireworks Master.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
