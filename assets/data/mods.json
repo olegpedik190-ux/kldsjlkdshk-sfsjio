@@ -27544,6 +27544,23 @@
         "meta": {
           "date": 1796577929
         }
+      },
+      {
+        "name": "Lion 4200",
+        "preview": "Lion 4200.webp",
+        "file": "Lion 4200.zip",
+        "tags": {
+          "effects": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "qizlik"
+          }
+        ],
+        "meta": {
+          "date": 1796676396
+        }
       }
     ],
     "shaders": [
