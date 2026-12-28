@@ -27092,6 +27092,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Visage MAZE WATCHER",
+        "preview": "Visage MAZE WATCHER.webp",
+        "file": "Visage MAZE WATCHER.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
