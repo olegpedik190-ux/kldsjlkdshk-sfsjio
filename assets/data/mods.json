@@ -25538,6 +25538,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Slark CURSED PIRATE",
+        "preview": "Slark CURSED PIRATE.webp",
+        "file": "Slark CURSED PIRATE.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
