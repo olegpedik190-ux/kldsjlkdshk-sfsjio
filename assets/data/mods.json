@@ -37151,6 +37151,20 @@
           "date": 1795162294,
           "commit-sha": "e385522091c89de83aff557764e5f5868900ba3c"
         }
+      },
+      {
+        "name": "Milky Pink Click",
+        "preview": "Milky Pink Click.webp",
+        "file": "Milky Pink Click.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "шемле"
+          }
+        ],
+        "meta": {
+          "date": 1797044039
+        }
       }
     ],
     "river": [
