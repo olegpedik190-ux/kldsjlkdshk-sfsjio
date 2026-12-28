@@ -28229,6 +28229,24 @@
         "meta": {
           "date": 1798227198
         }
+      },
+      {
+        "name": "Nyx Assassin Cosmic",
+        "preview": "Nyx Assassin Cosmic.webp",
+        "file": "Nyx Assassin Cosmic.zip",
+        "tags": {
+          "effects": true,
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "Anonymous"
+          }
+        ],
+        "meta": {
+          "date": 1798227198
+        }
       }
     ],
     "shaders": [
