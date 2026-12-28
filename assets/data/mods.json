@@ -25622,6 +25622,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Snapfire Redwood Dragon Matriarch",
+        "preview": "Snapfire Redwood Dragon Matriarch.webp",
+        "file": "Snapfire Redwood Dragon Matriarch.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
