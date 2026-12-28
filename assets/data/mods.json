@@ -27120,6 +27120,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Void Spirit Dragon Soul",
+        "preview": "Void Spirit Dragon Soul.webp",
+        "file": "Void Spirit Dragon Soul.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
