@@ -24264,6 +24264,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Phantom Lancer Undertaker",
+        "preview": "Phantom Lancer Undertaker.webp",
+        "file": "Phantom Lancer Undertaker.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
