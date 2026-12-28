@@ -25454,6 +25454,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Silencer Warden of the Estate",
+        "preview": "Silencer Warden of the Estate.webp",
+        "file": "Silencer Warden of the Estate.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
