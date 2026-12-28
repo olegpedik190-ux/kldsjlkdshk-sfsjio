@@ -23424,6 +23424,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Ogre Magi Ogre Classic Adventurer",
+        "preview": "Ogre Magi Ogre Classic Adventurer.webp",
+        "file": "Ogre Magi Ogre Classic Adventurer.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
