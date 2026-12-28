@@ -40717,6 +40717,27 @@
         "meta": {
           "date": 1797674044
         }
+      },
+      {
+        "name": "Ambient2",
+        "preview": "Ambient2.webp",
+        "file": "Ambient2.zip",
+        "tags": {
+          "video": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "gothprince"
+          },
+          {
+            "type": "source",
+            "url": "https://t.me/umbriferous01"
+          }
+        ],
+        "meta": {
+          "date": 1797674044
+        }
       }
     ],
     "tools": [
