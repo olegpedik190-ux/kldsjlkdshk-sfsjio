@@ -24236,6 +24236,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Phantom Lancer Phantom Reaper",
+        "preview": "Phantom Lancer Phantom Reaper.webp",
+        "file": "Phantom Lancer Phantom Reaper.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
