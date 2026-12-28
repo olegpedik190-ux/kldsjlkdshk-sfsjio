@@ -40679,6 +40679,23 @@
         "meta": {
           "date": 1797674044
         }
+      },
+      {
+        "name": "Ll D V2",
+        "preview": "Ll D V2.webp",
+        "file": "Ll D V2.zip",
+        "tags": {
+          "video": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "dispxrsion"
+          }
+        ],
+        "meta": {
+          "date": 1797674044
+        }
       }
     ],
     "tools": [
