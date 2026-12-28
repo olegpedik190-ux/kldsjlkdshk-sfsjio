@@ -26028,6 +26028,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Sven Carapace of the Sapphire Brood",
+        "preview": "Sven Carapace of the Sapphire Brood.webp",
+        "file": "Sven Carapace of the Sapphire Brood.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
