@@ -23774,6 +23774,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Oracle The Gilded Hour",
+        "preview": "Oracle The Gilded Hour.webp",
+        "file": "Oracle The Gilded Hour.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
