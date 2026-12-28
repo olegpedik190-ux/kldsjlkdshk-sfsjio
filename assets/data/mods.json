@@ -23410,6 +23410,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Ogre Magi Ogre Blacksmith Brothers",
+        "preview": "Ogre Magi Ogre Blacksmith Brothers.webp",
+        "file": "Ogre Magi Ogre Blacksmith Brothers.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
