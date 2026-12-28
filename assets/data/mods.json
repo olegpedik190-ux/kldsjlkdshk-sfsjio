@@ -25356,6 +25356,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Shadow Fiend Pariah",
+        "preview": "Shadow Fiend Pariah.webp",
+        "file": "Shadow Fiend Pariah.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
