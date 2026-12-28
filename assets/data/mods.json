@@ -42308,6 +42308,24 @@
         "meta": {
           "date": 1796169623
         }
+      },
+      {
+        "name": "Dark Items Updated",
+        "preview": "Dark Items Updated.webp",
+        "file": "Dark Items Updated.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Masuo"
+          },
+          {
+            "type": "author",
+            "url": "lebensinhalt"
+          }
+        ],
+        "meta": {
+          "date": 1797762246
+        }
       }
     ],
     "wards": [
