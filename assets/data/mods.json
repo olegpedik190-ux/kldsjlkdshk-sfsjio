@@ -23186,6 +23186,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Natures Prophet Soul Tree",
+        "preview": "Natures Prophet Soul Tree.webp",
+        "file": "Natures Prophet Soul Tree.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
