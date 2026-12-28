@@ -25188,6 +25188,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Ringmaster The Puppet",
+        "preview": "Ringmaster The Puppet.webp",
+        "file": "Ringmaster The Puppet.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
