@@ -25258,6 +25258,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Rubick Volatile Apothecary",
+        "preview": "Rubick Volatile Apothecary.webp",
+        "file": "Rubick Volatile Apothecary.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
