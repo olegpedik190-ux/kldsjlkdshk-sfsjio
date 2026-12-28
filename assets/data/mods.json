@@ -26392,6 +26392,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Tidehunter Maelrawns abyssal Guard",
+        "preview": "Tidehunter Maelrawns abyssal Guard.webp",
+        "file": "Tidehunter Maelrawns abyssal Guard.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
