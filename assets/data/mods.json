@@ -26000,6 +26000,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Storm Spirit The Thunder Bard",
+        "preview": "Storm Spirit The Thunder Bard.webp",
+        "file": "Storm Spirit The Thunder Bard.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
