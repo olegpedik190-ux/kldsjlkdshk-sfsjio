@@ -26728,6 +26728,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Underlord Abyssal Spacelord",
+        "preview": "Underlord Abyssal Spacelord.webp",
+        "file": "Underlord Abyssal Spacelord.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
