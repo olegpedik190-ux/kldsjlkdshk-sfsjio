@@ -26308,6 +26308,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Templar Assassin Twilight Performance",
+        "preview": "Templar Assassin Twilight Performance.webp",
+        "file": "Templar Assassin Twilight Performance.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
