@@ -39908,6 +39908,23 @@
         "meta": {
           "date": 1796912640
         }
+      },
+      {
+        "name": "Yuuta Okkotsu",
+        "preview": "Yuuta Okkotsu.webp",
+        "file": "Yuuta Okkotsu.zip",
+        "tags": {
+          "image": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "bledina"
+          }
+        ],
+        "meta": {
+          "date": 1796912640
+        }
       }
     ],
     "tools": [
