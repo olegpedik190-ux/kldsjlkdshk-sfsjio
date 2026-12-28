@@ -25062,6 +25062,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Riki Double Cold Smoke",
+        "preview": "Riki Double Cold Smoke.webp",
+        "file": "Riki Double Cold Smoke.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
