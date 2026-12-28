@@ -26700,6 +26700,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Tusk Polar Star Pursuer",
+        "preview": "Tusk Polar Star Pursuer.webp",
+        "file": "Tusk Polar Star Pursuer.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
