@@ -26042,6 +26042,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Sven Cosmic Hermit",
+        "preview": "Sven Cosmic Hermit.webp",
+        "file": "Sven Cosmic Hermit.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
