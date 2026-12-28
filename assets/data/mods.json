@@ -27607,6 +27607,20 @@
         "meta": {
           "date": 1796912640
         }
+      },
+      {
+        "name": "Kinofthesangstrathfold Ursa",
+        "preview": "Kinofthesangstrathfold Ursa.webp",
+        "file": "Kinofthesangstrathfold Ursa.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "lutifinger"
+          }
+        ],
+        "meta": {
+          "date": 1797004033
+        }
       }
     ],
     "shaders": [
