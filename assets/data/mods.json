@@ -27400,6 +27400,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Wraith King Wraith Captain",
+        "preview": "Wraith King Wraith Captain.webp",
+        "file": "Wraith King Wraith Captain.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
