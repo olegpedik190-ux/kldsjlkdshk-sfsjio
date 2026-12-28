@@ -25034,6 +25034,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Razor Wyrmscale Acolyte",
+        "preview": "Razor Wyrmscale Acolyte.webp",
+        "file": "Razor Wyrmscale Acolyte.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
