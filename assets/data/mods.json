@@ -24376,6 +24376,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Primal Beast Stoneclaw Colossus",
+        "preview": "Primal Beast Stoneclaw Colossus.webp",
+        "file": "Primal Beast Stoneclaw Colossus.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
