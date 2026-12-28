@@ -25916,6 +25916,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Spirit Breaker Reality Piercer (2)",
+        "preview": "Spirit Breaker Reality Piercer 2.webp",
+        "file": "Spirit Breaker Reality Piercer 2.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
