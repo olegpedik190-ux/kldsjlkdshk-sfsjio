@@ -40163,6 +40163,23 @@
         "meta": {
           "date": 1797226106
         }
+      },
+      {
+        "name": "Kaneki Color",
+        "preview": "Kaneki Color.webp",
+        "file": "Kaneki Color.zip",
+        "tags": {
+          "video": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "gothprince"
+          }
+        ],
+        "meta": {
+          "date": 1797226106
+        }
       }
     ],
     "tools": [
