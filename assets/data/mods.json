@@ -27795,6 +27795,28 @@
         "meta": {
           "date": 1797404667
         }
+      },
+      {
+        "name": "Keeper Of The Light Kinetic Gem",
+        "preview": "Keeper Of The Light Kinetic Gem.webp",
+        "file": "Keeper Of The Light Kinetic Gem.zip",
+        "tags": {
+          "effects": true,
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          },
+          {
+            "type": "modded",
+            "url": "gothprince"
+          }
+        ],
+        "meta": {
+          "date": 1797498245
+        }
       }
     ],
     "shaders": [
