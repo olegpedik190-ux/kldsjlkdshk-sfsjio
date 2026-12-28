@@ -30452,6 +30452,24 @@
               "meta": {
                 "date": 1798058265
               }
+            },
+            {
+              "name": "Shadow Fiend Desolation Gold",
+              "preview": "Shadow Fiend Desolation Gold.webp",
+              "file": "Shadow Fiend Desolation Gold.zip",
+              "tags": {
+                "arms": true,
+                "effects": true
+              },
+              "links": [
+                {
+                  "type": "author",
+                  "url": "XIIIpsiblade"
+                }
+              ],
+              "meta": {
+                "date": 1798304163
+              }
             }
           ]
         },
