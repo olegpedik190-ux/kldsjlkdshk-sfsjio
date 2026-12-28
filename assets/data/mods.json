@@ -24558,6 +24558,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Pudge Cursed Miner",
+        "preview": "Pudge Cursed Miner.webp",
+        "file": "Pudge Cursed Miner.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
