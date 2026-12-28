@@ -27372,6 +27372,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Wraith King Scarlet Lords",
+        "preview": "Wraith King Scarlet Lords.webp",
+        "file": "Wraith King Scarlet Lords.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
