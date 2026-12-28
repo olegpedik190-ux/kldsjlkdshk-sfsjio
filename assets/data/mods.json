@@ -26490,6 +26490,20 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Tinker DOcto",
+        "preview": "Tinker DOcto.webp",
+        "file": "Tinker DOcto.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1796576769
+        }
       }
     ],
     "shaders": [
