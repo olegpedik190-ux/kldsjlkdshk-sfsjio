@@ -47574,6 +47574,24 @@
         "meta": {
           "date": 1797762246
         }
+      },
+      {
+        "name": "Winlose E3E3E3 Sound Kit",
+        "preview": "Winlose E3E3E3 Sound Kit.webp",
+        "file": "Winlose E3E3E3 Sound Kit.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "e3e3e3"
+          },
+          {
+            "type": "preview",
+            "url": "https://www.youtube.com/watch?v=E9XM8C_YK4k"
+          }
+        ],
+        "meta": {
+          "date": 1798520652
+        }
       }
     ],
     "packs": [
