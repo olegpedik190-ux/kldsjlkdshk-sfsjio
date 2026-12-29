@@ -28395,6 +28395,23 @@
         "meta": {
           "date": 1798520652
         }
+      },
+      {
+        "name": "Beastmaster Egorstrubkami",
+        "preview": "Beastmaster Egorstrubkami.webp",
+        "file": "Beastmaster Egorstrubkami.zip",
+        "tags": {
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "cvrsxd4425"
+          }
+        ],
+        "meta": {
+          "date": 1798520652
+        }
       }
     ],
     "shaders": [
