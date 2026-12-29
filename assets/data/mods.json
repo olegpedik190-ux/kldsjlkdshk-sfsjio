@@ -47606,6 +47606,24 @@
         "meta": {
           "date": 1798520652
         }
+      },
+      {
+        "name": "Dota 2 Lost Media",
+        "preview": "Dota 2 Lost Media.webp",
+        "file": "Dota 2 Lost Media.zip",
+        "links": [
+          {
+            "type": "author",
+            "url": "waitureally"
+          },
+          {
+            "type": "source",
+            "url": "https://web.telegram.org/a/#-1001684734302"
+          }
+        ],
+        "meta": {
+          "date": 1798520652
+        }
       }
     ],
     "packs": [
