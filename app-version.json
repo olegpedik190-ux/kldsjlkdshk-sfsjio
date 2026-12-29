@@ -1,5 +1,5 @@
 {
-  "version": "2.8.18",
+  "version": "2.8.19",
   "url": "https://github.com/olegpedik190-ux/kldsjlkdshk-sfsjio/releases/download/app/nekoskin-Setup.exe",
-  "notes": "Новый экран запуска: логотип N и название nekoskin по буквам, вуаль растворяется"
+  "notes": "Анимации внутри приложения: подъём карточек и наезд превью, пружина вкладок, маркер в панели, мягче переходы экранов"
 }
