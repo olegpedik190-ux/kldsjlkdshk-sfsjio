@@ -28363,6 +28363,24 @@
         "meta": {
           "date": 1796576769
         }
+      },
+      {
+        "name": "Luna Black And Dark",
+        "preview": "Luna Black And Dark.webp",
+        "file": "Luna Black And Dark.zip",
+        "tags": {
+          "effects": true,
+          "icons": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "Harlord"
+          }
+        ],
+        "meta": {
+          "date": 1798520652
+        }
       }
     ],
     "shaders": [
