@@ -28412,6 +28412,23 @@
         "meta": {
           "date": 1798520652
         }
+      },
+      {
+        "name": "Faceless Void Timeless Void",
+        "preview": "Faceless Void Timeless Void.webp",
+        "file": "Faceless Void Timeless Void.zip",
+        "tags": {
+          "effects": true
+        },
+        "links": [
+          {
+            "type": "author",
+            "url": "Mirik522"
+          }
+        ],
+        "meta": {
+          "date": 1798520652
+        }
       }
     ],
     "shaders": [
